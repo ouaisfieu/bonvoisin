@@ -1,0 +1,2258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Du conditionnel à l’indicatif - L’affaire de Bonvoisin et le renseignement belge, 1981-2024</title>
+<meta name="description" content="Enquête critique et sourcée sur l'affaire de Bonvoisin, de la note de la Sûreté de l'État de mai 1981 aux excuses ordonnées par la cour d'appel de Liège.">
+<meta name="color-scheme" content="light dark">
+<style>
+@font-face{font-family:"Crimson Text";src:url(polices/crimson-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Crimson Text";src:url(polices/crimson-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Crimson Text";src:url(polices/crimson-semibold.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{--papier:#eef2f1;--feuille:#fbfcfc;--encre:#18242b;--gris:#52626a;--trait:#c3cecd;--stylo:#1f45b5;
+  --texte:"Crimson Text",Georgia,"Times New Roman",serif;--outil:"Fira Sans","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--papier:#16212a;--feuille:#1c2933;--encre:#e3eaea;--gris:#a3b3b8;--trait:#3b4d58;--stylo:#9db6ff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--encre);font:400 1.22rem/1.55 var(--texte)}
+a{color:var(--stylo);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:focus-visible,summary:focus-visible,.tableau:focus-visible{outline:2px solid var(--stylo);outline-offset:3px}
+
+.ouverture{padding:clamp(2.5rem,8vw,6.5rem) clamp(1.1rem,5vw,4.5rem) clamp(2rem,5vw,4rem);max-width:78rem}
+.ouverture h1{font-weight:400;font-size:clamp(2.7rem,8vw,6.2rem);line-height:.98;letter-spacing:-.022em;margin:0;max-width:11ch;text-wrap:balance}
+.ouverture .sous{font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.3;margin:1.4rem 0 0;max-width:32ch}
+.minute{margin:clamp(2.5rem,6vw,4.5rem) 0 0;padding:1.7rem clamp(1.1rem,3vw,2.2rem) 1.4rem;background:var(--feuille);border:1px solid var(--trait);max-width:46rem}
+.minute p{margin:0;font-size:clamp(1.45rem,3.6vw,2.25rem);line-height:1.75}
+.minute .mot{position:relative;white-space:nowrap}
+.minute s{text-decoration:line-through;text-decoration-color:var(--stylo);text-decoration-thickness:2px}
+.minute ins{position:absolute;left:.1em;top:-1.08em;color:var(--stylo);font-style:italic;text-decoration:none;transform:rotate(-3deg);line-height:1}
+.minute figcaption{font:400 .86rem/1.5 var(--outil);color:var(--gris);margin-top:1rem;max-width:62ch}
+.formats{font:400 .98rem/1.5 var(--outil);margin:1.8rem 0 0}
+.formats a{margin-right:1.4rem;white-space:nowrap}
+
+.livre{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);background:var(--feuille);border-top:1px solid var(--trait)}
+.sommaire{border-right:1px solid var(--trait);font:400 .87rem/1.4 var(--outil)}
+.sommaire details{position:sticky;top:0;max-height:100vh;overflow:auto;padding:2rem 1.3rem 2rem clamp(1.1rem,3vw,2.2rem)}
+.sommaire summary{font-weight:600;cursor:pointer;margin-bottom:.8rem}
+.sommaire ol{list-style:none;margin:0;padding:0}
+.sommaire>details>ol>li{margin-bottom:.95rem}
+.sommaire>details>ol>li>a{font-weight:600}
+.sommaire li li{margin:.32rem 0 .32rem .8rem}
+.sommaire a{color:var(--encre);text-decoration:none}
+.sommaire a:hover{color:var(--stylo);text-decoration:underline}
+
+main{padding:clamp(1.8rem,5vw,4rem) clamp(1.1rem,5vw,4.5rem) 5rem;min-width:0}
+main>*{max-width:40rem}
+main>.tableau{max-width:54rem}
+main h1,main h2,main h3{line-height:1.15;text-wrap:balance}
+main h1{font-weight:400;font-size:clamp(2.1rem,4.6vw,3.1rem);letter-spacing:-.015em;margin:5.5rem 0 1.6rem;padding-top:1.3rem;border-top:3px solid var(--encre)}
+main h1:first-child{margin-top:0}
+main h2{font-weight:600;font-size:1.72rem;margin:3.4rem 0 1rem}
+main h3{font-weight:600;font-size:1.28rem;margin:2.2rem 0 .6rem}
+main p,main ul,main ol{margin:0 0 1.05rem}
+main ul,main ol{padding-left:1.35rem}
+main li{margin-bottom:.5rem}
+main strong{font-weight:600}
+blockquote{margin:1.8rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--stylo);font-size:1.32rem;line-height:1.42}
+sup.src{font:400 .64em/0 var(--outil);margin-left:.12em;white-space:nowrap}
+sup.src a{text-decoration:none;padding:.35em .1em}
+sup.src a:hover{text-decoration:underline}
+.tableau{overflow-x:auto;margin:1.5rem 0 1.9rem}
+table{border-collapse:collapse;width:100%;font:400 .92rem/1.42 var(--outil)}
+th,td{text-align:left;vertical-align:top;padding:.55rem 1rem .55rem 0;border-bottom:1px solid var(--trait)}
+th{font-weight:600;border-bottom:2px solid var(--encre)}
+td:first-child{min-width:7.5rem}
+td>sup.src:only-child{font-size:.95em;line-height:inherit;vertical-align:baseline;margin:0}
+.sources{display:grid;grid-template-columns:2.3rem minmax(0,1fr);font:400 .93rem/1.48 var(--outil);margin:0 0 1rem}
+.sources dt{color:var(--gris);font-variant-numeric:tabular-nums}
+.sources dd{margin:0 0 .85rem;overflow-wrap:anywhere}
+.sources dt:target,.sources dt:target+dd{background:color-mix(in srgb,var(--stylo) 13%,transparent)}
+.acces{font-weight:600}
+.note{color:var(--gris)}
+.colophon{padding:2.2rem clamp(1.1rem,5vw,4.5rem) 3rem;font:400 .9rem/1.55 var(--outil);color:var(--gris);border-top:1px solid var(--trait)}
+.colophon p{max-width:68ch;margin:0 0 .7rem}
+
+@media (max-width:900px){
+  body{font-size:1.16rem}
+  .livre{display:block}
+  .sommaire{border-right:0;border-bottom:1px solid var(--trait)}
+  .sommaire details{position:static;max-height:none;padding:1rem 1.1rem}
+  .sommaire summary{margin:0}
+  .sommaire details[open] summary{margin-bottom:.9rem}
+  .sommaire li a{display:block;padding:.2rem 0}
+  table{min-width:33rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:A5;margin:17mm 15mm 18mm;@bottom-center{content:counter(page);font:9pt Georgia,serif}}
+@page:first{@bottom-center{content:""}}
+@media print{
+  :root{--papier:#fff;--feuille:#fff;--encre:#111b20;--gris:#4b585e;--trait:#b9c3c2;--stylo:#1f45b5}
+  body{font-size:11pt;line-height:1.42}
+  .ouverture{padding:18mm 0 0;break-after:page}
+  .ouverture h1{font-size:36pt}.ouverture .sous{font-size:15pt}
+  .minute{margin-top:22mm}.minute p{font-size:17pt}.formats{display:none}
+  .livre{display:block;border:0}
+  .sommaire{border:0;break-after:page;font-size:9.5pt}
+  .sommaire details{position:static;max-height:none;overflow:visible;padding:0}
+  main{padding:0}main>*{max-width:none}
+  main h1{break-before:page;margin-top:0;font-size:23pt}
+  main h1:first-child{break-before:auto}
+  main h2{font-size:15pt;margin-top:9mm}main h3{font-size:12pt}
+  main h2,main h3{break-after:avoid}
+  main p,main li{orphans:2;widows:2}
+  main p a,.sources a{color:inherit;text-decoration:none}
+  .tableau{overflow:visible}table{font-size:8.3pt;min-width:0}td:first-child{min-width:0}
+  tr{break-inside:avoid}thead{display:table-header-group}
+  .sources{font-size:8.5pt}blockquote{font-size:12.5pt;break-inside:avoid}
+  .colophon{padding:8mm 0 0;font-size:8.5pt}
+}
+</style>
+</head>
+<body>
+<header class="ouverture">
+  <h1>Du conditionnel à l’indicatif</h1>
+  <p class="sous">L’affaire de Bonvoisin et le renseignement belge, 1981-2024</p>
+  <figure class="minute">
+    <p>Le baron <span class="mot"><s>paierait</s><ins>paie</ins></span> le loyer.</p>
+    <figcaption>Illustration. Une note de février 1981 employait le conditionnel, selon le magazine MO*. Le Comité permanent R a constaté que des rapports de la Sûreté avaient été réécrits à l’indicatif, sans trouver trace d’une vérification.</figcaption>
+  </figure>
+  <p class="formats"><a href="telechargements/du-conditionnel-a-l-indicatif.pdf">Lire en PDF</a><a href="telechargements/du-conditionnel-a-l-indicatif.epub">Lire en EPUB</a></p>
+</header>
+<div class="livre">
+<nav class="sommaire" aria-label="Sommaire"><details open><summary>Sommaire</summary><ol><li><a href="#avant-propos">Avant-propos</a></li><li><a href="#première-partie.-avant-la-note">Première partie. Avant la
+note</a><ol><li><a href="#un-nom-un-parti-une-revue">1. Un nom, un parti, une revue</a></li><li><a href="#un-service-sans-loi">2. Un service sans loi</a></li><li><a href="#le-pio-ou-le-renseignement-en-sous-traitance">3. Le PIO, ou le
+renseignement en sous-traitance</a></li></ol></li><li><a href="#deuxième-partie.-la-note">Deuxième partie. La note</a><ol><li><a href="#quarante-jours-du-printemps-1981">4. Quarante jours du printemps
+1981</a></li><li><a href="#dater-un-document">5. Dater un document</a></li><li><a href="#du-conditionnel-à-lindicatif">6. Du conditionnel à
+l’indicatif</a></li><li><a href="#la-fuite-et-ses-effets">7. La fuite et ses effets</a></li><li><a href="#smets-latinus-et-le-westland-new-post">8. Smets, Latinus et le
+Westland New Post</a></li></ol></li><li><a href="#troisième-partie.-les-prétoires">Troisième partie. Les
+prétoires</a><ol><li><a href="#la-plainte-contre-la-sûreté-1983-1992">9. La plainte contre la
+Sûreté (1983-1992)</a></li><li><a href="#pdg-et-cidep-dix-neuf-ans-de-procédure">10. PDG et CIDEP :
+dix-neuf ans de procédure</a></li><li><a href="#les-autres-dossiers">11. Les autres dossiers</a></li><li><a href="#strasbourg-trois-fois">12. Strasbourg, trois fois</a></li><li><a href="#les-faux-du-kgb">13. Les faux du KGB</a></li></ol></li><li><a href="#quatrième-partie.-les-ombres">Quatrième partie. Les ombres</a><ol><li><a href="#comment-un-nom-devient-une-explication">14. Comment un nom
+devient une explication</a></li></ol></li><li><a href="#cinquième-partie.-les-excuses">Cinquième partie. Les
+excuses</a><ol><li><a href="#quarante-ans-pour-une-lettre">15. Quarante ans pour une
+lettre</a></li><li><a href="#un-juge-peut-il-ordonner-des-excuses">16. Un juge peut-il
+ordonner des excuses ?</a></li><li><a href="#contrôler-ceux-qui-savent">17. Contrôler ceux qui savent</a></li></ol></li><li><a href="#sixième-partie.-bilan">Sixième partie. Bilan</a><ol><li><a href="#la-thèse-de-la-défense-dans-sa-version-la-plus-forte">18. La
+thèse de la défense, dans sa version la plus forte</a></li><li><a href="#deux-légendes-à-lépreuve">19. Deux légendes à l’épreuve</a></li><li><a href="#une-bibliothèque-partisane">20. Une bibliothèque partisane</a></li><li><a href="#ce-quon-ne-sait-pas">21. Ce qu’on ne sait pas</a></li><li><a href="#conclusion.-le-coût-dune-désinence">Conclusion. Le coût d’une
+désinence</a></li></ol></li><li><a href="#annexes">Annexes</a><ol><li><a href="#a.-chronologie-générale">A. Chronologie générale</a></li><li><a href="#b.-tableau-des-procédures">B. Tableau des procédures</a></li><li><a href="#c.-les-procédures-qui-sattendent">C. Les procédures qui
+s’attendent</a></li><li><a href="#d.-erreurs-fréquentes-et-corrections">D. Erreurs fréquentes et
+corrections</a></li><li><a href="#e.-personnes">E. Personnes</a></li><li><a href="#f.-sigles">F. Sigles</a></li></ol></li><li><a href="#registre-des-sources">Registre des sources</a></li></ol></details></nav>
+<main>
+<h1 id="avant-propos">Avant-propos</h1>
+<p>Le 11 mai 1981, un ministre belge de la Justice adresse une note de
+renseignement à une commission du Sénat. Huit jours plus tard, elle est
+dans le journal. Elle présente un baron bruxellois, trésorier de l’aile
+droite du Parti social-chrétien, comme le financier d’une milice
+d’extrême droite. Il faudra attendre le 28 mars 2024 pour que l’État
+soit définitivement tenu de s’en excuser, non parce que l’homme aurait
+été reconnu irréprochable, mais parce que la note affirmait ce que le
+service ne savait pas.</p>
+<p>Entre ces deux dates, l’affaire a produit deux légendes. Dans la
+première, Benoît de Bonvoisin est le « baron noir », argentier occulte
+de tout ce que la Belgique des années 1980 a compté de complots. Dans la
+seconde, il est un Dreyfus belge, innocenté de tout par la justice. Ce
+livre soutient que les deux sont fausses et que l’histoire réelle est
+plus instructive, parce qu’elle porte sur une chose précise : le passage
+d’un verbe du conditionnel à l’indicatif dans un document d’État, et ce
+qu’il en coûte de le défaire.</p>
+<h2 id="ce-que-lenquête-établit">Ce que l’enquête établit</h2>
+<ul>
+<li><strong>La faute de l’État est jugée.</strong> La note de mai 1981
+contenait des informations non vérifiées. La cour d’appel de Mons l’a
+reconnue fautive en 2020, celle de Liège a ordonné des excuses écrites
+en
+2023<sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup>.</li>
+<li><strong>L’intérêt de la Sûreté pour le baron n’était pas
+illégitime.</strong> Le Comité permanent R, qui a condamné la méthode, a
+admis le motif : activités, voyages, contacts avec des mouvements
+d’extrême
+droite<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a>,
+<a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.</li>
+<li><strong>Le parcours pénal se termine sans condamnation dans le grand
+dossier financier.</strong> Acquittement dans le volet CIDEP,
+prescription dans le volet PDG, le 12 mai
+2000<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.
+Une prescription n’est ni une condamnation ni une déclaration
+d’innocence.</li>
+<li><strong>Aucune juridiction ne l’a condamné, ni même jugé, dans les
+affaires de sang.</strong> Tueries du Brabant, réseaux clandestins,
+dossiers X : pas d’inculpation connue.</li>
+<li><strong>Le baron a lui-même versé des faux au débat.</strong> En
+2009, un tribunal bruxellois a constaté que des documents fabriqués pour
+faire passer l’ancien chef de la Sûreté pour un agent soviétique avaient
+été transmis par lui. Il n’a pas été jugé pour ces
+faits<sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.</li>
+</ul>
+<h2 id="ce-que-ce-livre-corrige">Ce que ce livre corrige</h2>
+<p>En confrontant les récits existants aux décisions de justice, on
+trouve des erreurs qui se recopient d’un texte à l’autre. Les
+principales sont les suivantes ; l’annexe D les détaille.</p>
+<ol type="1">
+<li>La cour d’appel de Mons <strong>n’a pas</strong> ordonné d’excuses
+en 2020 : elle les a refusées. C’est la Cour de cassation, le 26
+novembre 2021, puis la cour d’appel de Liège, le 14 novembre 2023, qui
+les ont imposées.</li>
+<li>La condamnation de 1996 pour recel dans l’affaire Sophie Barat,
+souvent citée contre le baron, aurait été <strong>réformée en
+appel</strong>. La citer seule est trompeur.</li>
+<li>L’action civile contre l’État <strong>ne commence pas en
+2011</strong> mais le 8 mars 1983.</li>
+<li>L’affaire <strong>est bien allée à Strasbourg</strong>, trois fois,
+sans qu’aucun constat de violation ait été trouvé.</li>
+<li>L’arrêt bruxellois du 18 avril 1997, sur lequel s’appuie une annexe
+parlementaire très sévère pour le baron, <strong>a été cassé</strong>
+quelques semaines après la remise du rapport.</li>
+</ol>
+<h2 id="comment-lire-ce-livre">Comment lire ce livre</h2>
+<p>Chaque affirmation est rattachée à une source, dont la nature est
+indiquée dans le registre final. Quatre formules reviennent, toujours
+dans le même sens.</p>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Formule</th>
+<th>Sens</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Établi</strong></td>
+<td>Décision de justice, document parlementaire ou constat d’un organe
+de contrôle</td>
+</tr>
+<tr class="even">
+<td><strong>Rapporté</strong></td>
+<td>Presse ou travaux sérieux, sans pièce originale consultée</td>
+</tr>
+<tr class="odd">
+<td><strong>Allégué</strong></td>
+<td>Affirmation d’une partie, d’un témoin ou d’un auteur engagé</td>
+</tr>
+<tr class="even">
+<td><strong>Inconnu</strong></td>
+<td>Les sources accessibles ne permettent pas de répondre</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trois limites doivent être dites d’emblée. Les arrêts belges de 1992,
+1997, 2000, 2020 et 2023 n’ont pas été lus dans leur texte intégral :
+ils sont connus par la Cour européenne, la doctrine, des documents
+parlementaires et la presse. Le rapport du Comité R est cité d’après
+ceux qui l’ont lu et d’après l’exposé de son président devant les
+parlementaires. Enfin, plusieurs livres importants figurent dans la
+bibliographie sans avoir été ouverts, et c’est signalé pour chacun. Ce
+travail est un état critique de la documentation accessible en ligne à
+la fin de 2026, pas une histoire définitive écrite sur archives.</p>
+<p>Benoît de Bonvoisin est né en 1939. Aucun avis de décès n’a été
+trouvé. Le texte est donc écrit au sujet d’une personne vivante, qui
+bénéficie de la présomption d’innocence pour tout ce qui n’a pas été
+jugé. Il en va de même des autres personnes citées.</p>
+<h1 id="première-partie.-avant-la-note">Première partie. Avant la
+note</h1>
+<h2 id="un-nom-un-parti-une-revue">1. Un nom, un parti, une revue</h2>
+<p>Benoît de Bonvoisin naît à Etterbeek le 14 mars 1939. Par son père
+Pierre, dirigeant de la banque de la Société générale, et par son
+grand-père maternel Alexandre Galopin, gouverneur de la Société générale
+de Belgique assassiné en 1944 par des collaborateurs, il appartient au
+cœur de la bourgeoisie financière du
+pays<sup class="src"><a href="#s-wikide" title="Wikipédia (de)" aria-label="Source 6, Wikipédia (de)">6</a>,
+<a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup>.
+Le titre de baron est récent : son père l’a reçu en
+1957<sup class="src"><a href="#s-wikide" title="Wikipédia (de)" aria-label="Source 6, Wikipédia (de)">6</a></sup>.
+L’héritier ne fait pas carrière dans la banque. Il entre en politique
+par l’entourage de Paul Vanden Boeynants, deux fois Premier ministre et
+longtemps ministre de la Défense, dont il devient le conseiller.</p>
+<p>Ce détail compte plus que la généalogie. Dans le Parti
+social-chrétien des années 1970, « VDB » incarne la droite bruxelloise,
+les classes moyennes, l’anticommunisme et une certaine idée de l’État
+fort. Son courant s’organise dans le <strong>CEPIC</strong>, Centre
+politique des indépendants et cadres chrétiens. De Bonvoisin en est le
+trésorier<sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup>.
+Il décrira plus tard le mouvement comme un groupement anticommuniste,
+défenseur des indépendants, hostile aussi bien aux excès du capitalisme
+qu’à la création de l’Inspection spéciale des impôts, et il dira y avoir
+imposé un contrôle strict des
+dépenses<sup class="src"><a href="#s-detijd1996" title="De Tijd, 18 mai 1996" aria-label="Source 8, De Tijd, 18 mai 1996">8</a></sup>.
+L’hostilité à l’administration fiscale n’est pas anodine : c’est cette
+inspection qui, en avril 1981, dénoncera les comptes de PDG.</p>
+<h3 id="cidep-et-pdg">CIDEP et PDG</h3>
+<p>Deux sociétés reviennent dans tout le dossier. On les confond
+souvent, alors que la justice les a traitées séparément et n’a pas
+conclu de la même façon.</p>
+<p><strong>CIDEP</strong> est la société d’édition liée au <em>Nouvel
+Europe Magazine</em> (NEM), mensuel classé à l’extrême droite par la
+plupart des auteurs et dirigé par Émile Lecerf. Plusieurs notices
+présentent de Bonvoisin comme son
+propriétaire<sup class="src"><a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup>.
+<strong>PDG</strong>, Promotion et Distributions Générales, est une
+société de promotion fondée en 1971 et dirigée par Jean-Marie
+Detournay<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.
+Selon la note de 1981 telle que la presse l’a résumée, son siège se
+trouvait rue Belliard, à l’adresse du secrétariat du
+CEPIC<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>.</p>
+<p>Qui contrôlait PDG ? La commission du Sénat sur Gladio écrit que la
+société « aurait été contrôlée » par le baron, au
+conditionnel<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.
+Ses défenseurs soutiennent qu’il n’en était ni membre ni
+administrateur<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+Les deux propositions ne s’excluent pas : on peut contrôler une société
+sans y figurer. C’est même tout l’objet du soupçon d’« hommes de
+paille ». Mais entre une présomption raisonnable et un fait démontré, il
+y a la distance que la note de 1981 a franchie d’un trait.</p>
+<h3 id="les-fréquentations">Les fréquentations</h3>
+<p>La proximité du baron avec des milieux d’extrême droite ne sort pas
+de l’imagination d’un policier. Le CRISP, centre de recherche peu
+suspect de sensationnalisme, relève les relations entre le CEPIC et
+trois organisations de cette mouvance, le NEM, le Front de la Jeunesse
+et les Forces nouvelles, et signale l’installation en 1980 d’un
+« Institut européen de développement » au château de Maizeret, propriété
+du
+baron<sup class="src"><a href="#s-crisp1350" title="CRISP, CH 1350" aria-label="Source 12, CRISP, CH 1350">12</a></sup>.
+Le Comité R, trente ans plus tard, mentionnera des contacts avec des
+mouvements d’extrême droite pour juger l’attention de la Sûreté
+légitime<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.</p>
+<p>D’autres épisodes circulent sur des bases beaucoup plus fragiles.</p>
+<ul>
+<li><strong>La réunion de Maizeret.</strong> Le 22 novembre 1975, le
+château aurait accueilli, à l’initiative de Lecerf, des représentants de
+plusieurs partis d’extrême droite européens. L’information provient des
+travaux de Klaartje Schrijvers, connus ici par une citation sur un
+forum<sup class="src"><a href="#s-schrijvers" title="Schrijvers" aria-label="Source 13, Schrijvers">13</a></sup>.
+Elle est plausible et mérite vérification, mais elle n’est pas
+établie.</li>
+<li><strong>Les cercles internationaux.</strong> L’appartenance au
+Cercle des Nations, puis au « Cercle » dit Pinay, est affirmée par
+plusieurs
+auteurs<sup class="src"><a href="#s-teacher" title="Teacher, Rogue Agents" aria-label="Source 14, Teacher, Rogue Agents">14</a>,
+<a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup>.
+L’Opus Dei, la Ligue anticommuniste mondiale ou les réseaux paneuropéens
+de l’époque sont ajoutés par des sites qui empilent les sigles sans
+produire de pièce.</li>
+<li><strong>Le Zaïre.</strong> <em>De Tijd</em> rapporte en 1996 qu’une
+source accusait Mobutu d’avoir cofinancé des mouvements de droite
+belges, dont le CEPIC. Le baron nie avoir jamais reçu un franc pour le
+CEPIC<sup class="src"><a href="#s-detijd1996" title="De Tijd, 18 mai 1996" aria-label="Source 8, De Tijd, 18 mai 1996">8</a></sup>.</li>
+</ul>
+<p><strong>Ce qu’on peut en retenir.</strong> Un notable de la droite
+chrétienne, éditeur d’une revue radicale, entretenait avec l’extrême
+droite des relations que des sources sérieuses attestent. Un service de
+renseignement chargé de surveiller les milices privées avait des raisons
+de s’y intéresser. Rien de cela ne prouve qu’il finançait une
+milice.</p>
+<h2 id="un-service-sans-loi">2. Un service sans loi</h2>
+<p>En 1981, la Sûreté de l’État existe depuis un siècle et demi et
+aucune loi organique ne définit ses missions. Aucun organe permanent ne
+la contrôle de l’extérieur. Les deux lacunes seront comblées dix et
+dix-sept ans plus
+tard<sup class="src"><a href="#s-comiter-hist" title="Comité R, historique" aria-label="Source 15, Comité R, historique">15</a></sup>.
+Le service civil dépend du ministre de la Justice ; le renseignement
+militaire, alors appelé SGR et son service de sécurité SDRA, dépend de
+la Défense.</p>
+<p>L’homme qui dirige la Sûreté depuis 1977 est un magistrat brugeois,
+<strong>Albert Raes</strong>, né en 1932. Il restera en poste jusqu’en
+1990<sup class="src"><a href="#s-wikiraes" title="Wikipédia, « Albert Raes »" aria-label="Source 16, Wikipédia, « Albert Raes »">16</a></sup>.
+Une seconde figure compte dans l’affaire : <strong>Christian
+Smets</strong>, fonctionnaire chargé des opérations, que l’on retrouvera
+auprès du Westland New Post.</p>
+<p>L’absence de loi ne signifiait pas absence de règles. Le service
+avait une hiérarchie et des usages : un agent recueille, un analyste
+recoupe, la direction transmet. L’intérêt du dossier de Bonvoisin est de
+montrer comment ce circuit a pu être contourné sans que personne,
+au-dehors, ait eu le moyen de s’en apercevoir.</p>
+<p>Deux contextes pèsent sur cette année 1981. Le premier est la montée
+des groupes paramilitaires : le Vlaamse Militanten Orde du côté flamand,
+le Front de la Jeunesse du côté francophone. La loi de 1934 sur les
+milices privées revient à l’ordre du jour et le Sénat crée une
+commission d’enquête sur le maintien de l’ordre et les milices privées,
+présidée par le socialiste flamand Jos Wijninckx. Le second est
+politique. Depuis octobre 1980, le ministre de la Justice est le
+socialiste Philippe Moureaux. Le trésorier du CEPIC est, lui, un proche
+de l’homme fort de la droite sociale-chrétienne. Quand la Sûreté écrit
+sur l’un pour informer l’autre, la note est aussi un objet politique,
+que ses auteurs le veuillent ou non.</p>
+<h2 id="le-pio-ou-le-renseignement-en-sous-traitance">3. Le PIO, ou le
+renseignement en sous-traitance</h2>
+<p>Avant la note de la Sûreté, il y a une histoire militaire. Elle est
+la mieux documentée des connexions entre le baron et le monde du
+renseignement, parce qu’une commission parlementaire l’a examinée. Elle
+est aussi la plus mal racontée.</p>
+<p>Le <strong>Public Information Office</strong> naît en 1974, d’une
+idée de la fin des années 1960 : former des conférenciers militaires
+pour répondre à la « subversion » dans l’opinion et dans les casernes.
+Il est rattaché à l’état-major de la Force terrestre et confié au major
+<strong>Jean-Marie Bougerol</strong>. Selon la commission d’enquête du
+Sénat sur Gladio, il sort vite de son rôle : sabotage de conférences,
+infiltration d’associations proches de l’armée, cours donnés à des
+groupes d’extrême droite comme le Front de la Jeunesse, collecte de
+renseignements sous couverture. Son bulletin <em>INFOREP</em> paraît à
+partir de septembre 1977. Son réseau d’informateurs, le « Groupe
+Miller », compte 455 personnes au 1er novembre
+1978<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.</p>
+<p>Qui payait ? Le ministère de la Défense pour une part. Le rapport
+évoque 600 000 francs par mois et une dette d’un peu plus de deux
+millions à la fin de 1978. La société PDG pour une autre part : elle
+finance <em>INFOREP</em> et des
+conférenciers<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.
+C’est ici que le baron apparaît, et les termes du Sénat méritent d’être
+pesés.</p>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Ce que dit le rapport</th>
+<th>Mode</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>PDG a financé INFOREP et les conférenciers</td>
+<td>Affirmatif</td>
+</tr>
+<tr class="even">
+<td>PDG aurait été contrôlée par le baron</td>
+<td>Conditionnel</td>
+</tr>
+<tr class="odd">
+<td>Une réunion au cabinet du ministre de la Défense aurait rassemblé le
+ministre, le baron et l’équipe</td>
+<td>Attribué à un témoignage</td>
+</tr>
+<tr class="even">
+<td>L’ingérence du baron a poussé une collaboratrice d’INFOREP à
+démissionner en mars 1980</td>
+<td>Affirmatif dans la transcription consultée, à vérifier sur
+l’original</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le PIO militaire est supprimé à la fin de 1978, avec effet au début
+de 1979. Les motifs cités sont l’indiscrétion de Bougerol, sa dépendance
+financière envers un homme politique et le risque d’un lâchage. Une
+partie des activités continue sous d’autres noms, et la commission avoue
+qu’un flou demeure sur les sources de financement à partir de
+1979<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.</p>
+<p>La conclusion du Sénat est double, et l’on n’en cite d’ordinaire
+qu’une moitié. D’un côté, des liens du PIO avec le Front de la Jeunesse
+et l’extrême droite, et une collaboration étroite entre le PIO et des
+membres du renseignement militaire. De l’autre, <strong>aucune preuve
+d’un lien structurel</strong> entre le PIO et les branches du
+<em>stay-behind</em> belge (SDRA VIII, STC/Mob), ni entre le PIO et le
+Westland New
+Post<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.
+Dire que de Bonvoisin « finançait Gladio » revient à souder deux
+dossiers que la commission a explicitement tenus séparés.</p>
+<p>Reste un paradoxe. À la fin des années 1970, une société présumée
+proche du baron contribuait à financer une officine liée à l’armée. En
+1981, l’autre service de renseignement du pays, le civil, faisait de lui
+sa cible. L’affaire de Bonvoisin n’oppose donc pas simplement un homme à
+« l’État ». Elle traverse un État dont les services ne partageaient ni
+la tutelle, ni les amis, ni les adversaires. Y voir une guerre des
+services serait toutefois aller au-delà des pièces : c’est une hypothèse
+raisonnable, que les archives, encore fermées, permettront peut-être de
+tester.</p>
+<h1 id="deuxième-partie.-la-note">Deuxième partie. La note</h1>
+<h2 id="quarante-jours-du-printemps-1981">4. Quarante jours du printemps
+1981</h2>
+<p>Le récit habituel tient en une ligne : la Sûreté écrit, le ministre
+transmet, <em>De Morgen</em> publie. Les dates, prises ensemble,
+racontent quelque chose de plus serré.</p>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Événement</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fin déc. 1980 - début janv. 1981</td>
+<td>Un circuit parallèle se met en place à la Sûreté autour de son
+administrateur général</td>
+<td><sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup></td>
+</tr>
+<tr class="even">
+<td>26 février</td>
+<td>Première note au ministre : le baron <em>paierait</em> le loyer des
+locaux du NEM</td>
+<td><sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup></td>
+</tr>
+<tr class="odd">
+<td>5 mars</td>
+<td>Deuxième note au ministre</td>
+<td><sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup></td>
+</tr>
+<tr class="even">
+<td>10 avril</td>
+<td>L’Inspection spéciale des impôts dénonce des infractions chez PDG ;
+une instruction s’ouvre</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>5 mai</td>
+<td>Note de la Sûreté établie à la demande du ministre</td>
+<td><sup class="src"><a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a></sup></td>
+</tr>
+<tr class="even">
+<td>11 mai</td>
+<td>Note du ministre à la commission Wijninckx</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a></sup></td>
+</tr>
+<tr class="odd">
+<td>19 mai</td>
+<td><em>De Morgen</em> publie le contenu de la note</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="even">
+<td>19 mai</td>
+<td>Perquisition au domicile du baron, en sa présence, dans le dossier
+PDG</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>Les deux dernières lignes sont rarement rapprochées. Le jour même où
+le journal désigne le trésorier du CEPIC comme bailleur de fonds de
+l’extrême droite, des enquêteurs fouillent son domicile dans une affaire
+fiscale. Cette coïncidence, tirée de la décision de la Cour européenne,
+admet plusieurs lectures. La perquisition a pu être fixée avant la
+fuite. Elle a pu être précipitée par elle. La fuite a pu être calée sur
+la perquisition. Aucune source consultée ne tranche.</p>
+<p>Une autre conclusion est en revanche possible. <strong>Le dossier PDG
+n’est pas né de l’article de <em>De Morgen</em>.</strong> L’instruction
+existait depuis la dénonciation fiscale du 10 avril. La thèse selon
+laquelle la fuite aurait déclenché toutes les poursuites est donc
+inexacte en l’état. Mais la prudence vaut dans les deux sens : les
+premières notes de la Sûreté datent de février et de mars, donc d’avant
+la dénonciation fiscale, et l’on ignore ce que les services se sont dit
+entre eux. L’antériorité du fisc sur le journal ne prouve pas son
+indépendance à l’égard de la Sûreté.</p>
+<h3 id="ce-que-disait-la-note">Ce que disait la note</h3>
+<p>D’après les extraits publiés, la note décrivait le trésorier du CEPIC
+comme finançant des groupements d’extrême droite par des hommes de
+paille et des sociétés. Elle parlait de versements de 300 000 à
+500 000 francs par an, pendant plusieurs années, en faveur d’un
+responsable de publication et du président national du Front de la
+Jeunesse, au moyen de
+PDG<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>.
+<em>De Morgen</em>, sous la signature de Walter De Bock, en tirait la
+conclusion dans son titre : le sommet du CEPIC finançait le Front de la
+Jeunesse.</p>
+<p>Ces chiffres sont ceux de la note. Ils ne sont pas confirmés, et
+c’est précisément leur statut que la justice a sanctionné quarante ans
+plus tard.</p>
+<h2 id="dater-un-document">5. Dater un document</h2>
+<p>De quel jour est la note ? La question paraît mince. Elle a pourtant
+produit des contradictions dans presque tous les textes consacrés à
+l’affaire, et elle oblige à distinguer des documents que l’on appelle
+tous « la note ».</p>
+<ul>
+<li><strong>La ou les notes de la Sûreté au ministre.</strong>
+<em>MO*</em> en cite deux, du 26 février et du 5
+mars<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>.
+La VRT en cite une du 5
+mai<sup class="src"><a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a></sup>.
+La proximité entre « 5 mars » et « 5 mai » laisse soupçonner une
+confusion dans l’une des sources, mais il est aussi possible que trois
+documents aient existé. <em>La Libre</em> parle simplement de deux
+notes<sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup>.</li>
+<li><strong>La synthèse du ministre à la commission.</strong> C’est elle
+qui engage l’État dans les procès civils. <em>La Libre</em> et la VRT,
+qui citent l’arrêt de Liège, la datent du <strong>11 mai
+1981</strong><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a></sup>.
+<em>L’Éventail</em> et Wikipédia en français reproduisent un libellé qui
+porte <strong>15
+mai</strong><sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a>,
+<a href="#s-wikifr" title="Wikipédia (fr)" aria-label="Source 18, Wikipédia (fr)">18</a></sup>.</li>
+</ul>
+<p>Deux rédactions indépendantes, rendant compte de l’arrêt au moment où
+il devenait définitif, donnent la même date, et la VRT la répète dans la
+clause qui limite la portée des excuses. <strong>Ce livre retient donc
+le 11 mai</strong>, avec une réserve qui ne sera levée que par la
+lecture du dispositif. L’hypothèse la plus économique est que l’une des
+dates soit celle de la rédaction et l’autre celle de l’envoi ou de la
+réception, mais ce n’est qu’une hypothèse.</p>
+<p>La même rigueur s’impose pour la chaîne des auteurs. La note jugée
+fautive n’est pas « la note de la Sûreté ». C’est une note <em>du
+ministre de la Justice</em>, rédigée à partir de rapports de la Sûreté.
+Le texte des excuses le dit : l’État s’excuse de l’avoir écrite « sous
+la plume du ministre de la
+Justice »<sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup>.
+La responsabilité que le droit a retenue est celle de l’État entier,
+service et cabinet confondus.</p>
+<h2 id="du-conditionnel-à-lindicatif">6. Du conditionnel à
+l’indicatif</h2>
+<p>En 2006, vingt-cinq ans après les faits, Benoît de Bonvoisin dépose
+plainte auprès du Comité permanent R contre la Sûreté et contre son
+ancien patron. L’existence de l’enquête est confirmée la même
+législature à la
+Chambre<sup class="src"><a href="#s-ch-ac888" title="Chambre, CRABV 51 COM 888" aria-label="Source 19, Chambre, CRABV 51 COM 888">19</a></sup>.
+Le Comité consulte ce qui reste du dossier, lit de larges extraits des
+procédures judiciaires, entend des témoins et clôt son enquête en
+2009<sup class="src"><a href="#s-comiter-senat" title="Sénat 5-545/1, 23 nov. 2010" aria-label="Source 20, Sénat 5-545/1, 23 nov. 2010">20</a></sup>.
+Un projet de rapport fuite dans <em>MO*</em> en février
+2010<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup> ;
+la version officielle paraît dans le rapport d’activités
+2009<sup class="src"><a href="#s-comiter2009" title="Comité R, rapport 2009" aria-label="Source 21, Comité R, rapport 2009">21</a></sup>.</p>
+<p>Son président, Guy Rapaille, parle devant les parlementaires d’une
+conclusion très critique sur le fonctionnement de la Sûreté à la fin des
+années 1970 et au début des années 1980, et vise surtout le recours à un
+circuit
+parallèle<sup class="src"><a href="#s-comiter-senat" title="Sénat 5-545/1, 23 nov. 2010" aria-label="Source 20, Sénat 5-545/1, 23 nov. 2010">20</a></sup>.
+Dans le détail, tel que la presse l’a rapporté, le Comité relève cinq
+défaillances<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.</p>
+<ol type="1">
+<li><strong>Un circuit hors hiérarchie.</strong> À partir de la fin de
+décembre 1980, des agents fidèles à l’administrateur général reçoivent
+leurs instructions directement de lui et lui rendent compte directement,
+parfois par des rapports manuscrits, parfois de vive voix. La ligne
+hiérarchique n’est pas informée.</li>
+<li><strong>Un effort soudain.</strong> À l’approche de la commission
+Wijninckx et pendant ses travaux, le service déploie des moyens
+inhabituels : filatures, informateurs mieux payés que d’autres.</li>
+<li><strong>Pas de vérification.</strong> Le Comité ne trouve ni demande
+de recoupement ni analyse. Les informations brutes montent telles
+quelles.</li>
+<li><strong>Une réécriture.</strong> Des rapports formulés au
+conditionnel sont mis à l’indicatif.</li>
+<li><strong>Un ciblage inexpliqué.</strong> D’autres personnes étaient
+citées dans les notes. Le Comité ne voit pas pourquoi le baron en est
+devenu la figure
+centrale<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>.</li>
+</ol>
+<p>Le quatrième point donne son titre à ce livre. Dans la langue du
+renseignement, le conditionnel n’est pas une politesse. Il transporte
+une évaluation : <em>telle source dit que, nous ne l’avons pas
+confirmé</em>. Le passage à l’indicatif efface l’évaluation sans
+signaler qu’elle a existé. Le lecteur, ici un ministre, puis des
+sénateurs, puis des journalistes, ne peut plus savoir qu’il y avait un
+doute.</p>
+<h3 id="qui-a-tenu-la-plume">Qui a tenu la plume ?</h3>
+<p>La presse qui résume le Comité attribue la réécriture à l’adjoint de
+l’administrateur général, sur demande de ce
+dernier<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.
+Les défenseurs du baron donnent un nom, Jacques De Vlieghere, et
+ajoutent un échelon : le ministre Moureaux aurait exigé un texte plus
+catégorique, avant d’affirmer à la Chambre n’avoir rien
+changé<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+Ils invoquent aussi un rapport du Comité supérieur de contrôle du 10
+juillet 1990 qui aurait constaté des
+modifications<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+Un indice va dans leur sens : en 1983, à la demande du nouveau ministre
+de la Justice Jean Gol, Raes aurait envoyé une version rédigée au
+conditionnel<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.</p>
+<p>Il faut distinguer ici trois propositions.</p>
+<ul>
+<li>La réécriture a eu lieu : <strong>établi</strong> par l’organe de
+contrôle.</li>
+<li>Elle s’est faite au sommet du service : <strong>établi</strong> dans
+son principe, le Comité visant l’intervention de la
+hiérarchie<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>.</li>
+<li>Elle répondait à une commande politique du ministre visant le
+baron : <strong>allégué</strong>. Aucune pièce accessible ne le
+démontre, et le Comité lui-même dit ne pas connaître la raison du
+ciblage<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.</li>
+</ul>
+<h3 id="ce-que-le-comité-a-refusé-de-dire">Ce que le Comité a refusé de
+dire</h3>
+<p>Le même rapport contient deux nuances que les récits de
+réhabilitation omettent. L’intérêt de la Sûreté pour le baron était
+légitime, au vu de ses activités, de ses voyages et de ses
+contacts<sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.
+Et la critique vise le circuit parallèle, non la Sûreté comme
+institution<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.
+Le Comité a jugé une manière de faire. Il n’a pas déclaré que le contenu
+de la note était faux ; il a constaté que personne ne s’était donné les
+moyens de savoir s’il était vrai.</p>
+<p>La nuance est décisive, parce qu’elle définit la nature exacte de la
+faute. Une information non vérifiée peut être exacte. Ce qui engage la
+responsabilité, c’est de la présenter comme démontrée.</p>
+<h3 id="une-enquête-entravée">Une enquête entravée</h3>
+<p>Le Comité s’est heurté à des portes closes. Il n’a pas obtenu les
+déclarations faites à huis clos par Raes devant la commission Wijninckx.
+Il n’a pas pu consulter les archives du journaliste Walter De Bock. Le
+dossier de la Sûreté ne contenait aucune pièce pour les années 1970 à
+1980. Beaucoup d’agents étaient morts, malades ou
+retraités<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.
+Enfin, l’article 48 de la loi de contrôle permet de citer des membres
+actuels des services, mais pas les anciens, lacune que le Comité
+demandait depuis des années de
+combler<sup class="src"><a href="#s-comiter-senat" title="Sénat 5-545/1, 23 nov. 2010" aria-label="Source 20, Sénat 5-545/1, 23 nov. 2010">20</a></sup>.</p>
+<p>L’absence de toute pièce sur la décennie 1970 est peut-être le
+constat le plus troublant. Si le baron était suivi pour ses
+fréquentations des années 1970, où sont les traces ? Si elles n’ont
+jamais existé, sur quoi reposait la note ? Si elles ont existé, qui les
+a retirées ? Le Comité pose le constat, pas la réponse.</p>
+<h2 id="la-fuite-et-ses-effets">7. La fuite et ses effets</h2>
+<p>Personne n’a jamais identifié officiellement l’auteur de la fuite. La
+liste des détenteurs possibles est courte (Sûreté, cabinet, commission)
+et aucun élément accessible ne permet de choisir. Les défenseurs du
+baron reprochent au ministre d’avoir refusé d’ouvrir une
+enquête<sup class="src"><a href="#s-sitebdb" title="benoitdebonvoisin.com" aria-label="Source 22, benoitdebonvoisin.com">22</a></sup>.
+Une thèse plus lourde affirme que des journalistes étaient rémunérés ou
+alimentés par la Sûreté. Elle est portée par la défense, qui l’attribue
+à une note d’un enquêteur du Comité
+R<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+Aucune décision de justice ne la confirme et elle ne doit pas être
+reprise comme un fait.</p>
+<p>Il vaut la peine de rendre justice à la logique du journal. <em>De
+Morgen</em> n’a pas inventé la note. Le document était authentique,
+émanait du ministre et portait sur un sujet d’intérêt public évident.
+L’erreur était en amont, et rien dans le texte ne la signalait. C’est
+l’autre effet de l’indicatif : il désarme aussi celui qui publie.</p>
+<p>Les conséquences politiques sont rapides. Le surnom de « baron noir »
+s’installe. Le PSC, sorti affaibli des élections de novembre 1981,
+dissout le CEPIC en
+1982<sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup>.
+La décision revient au président du parti, Gérard
+Deprez<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+On peut penser que la note n’a pas tué le CEPIC à elle seule, mais
+qu’elle rendait sa défense très difficile. À la fin de 1981, le
+financement public du film <em>L’Orchestre noir</em> avait déjà alimenté
+le ressentiment du camp du baron contre Philippe
+Moureaux<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.</p>
+<h2 id="smets-latinus-et-le-westland-new-post">8. Smets, Latinus et le
+Westland New Post</h2>
+<p>La crédibilité de la Sûreté sur l’extrême droite allait s’effondrer
+pour une autre raison. Le <strong>Westland New Post</strong>,
+groupuscule néonazi fondé par Paul Latinus en
+1979<sup class="src"><a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup>,
+était fréquenté par un fonctionnaire du service, Christian Smets.
+Celui-ci y aurait donné des cours de filature. L’affaire éclate en 1983
+et devient l’un des grands scandales du renseignement belge, documenté à
+chaud par le journaliste René
+Haquin<sup class="src"><a href="#s-haquin" title="Haquin, 1984" aria-label="Source 23, Haquin, 1984">23</a></sup>.</p>
+<p>S’agissait-il d’infiltrer un groupe dangereux ou de s’en servir ? Les
+versions restent inconciliables. Deux agents de la Sûreté ont raconté à
+des enquêteurs que Latinus aurait formé le WNP à la demande de
+Smets<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>.
+Albert Raes soutenait au contraire que le groupe visait à discréditer
+son
+service<sup class="src"><a href="#s-ch573-9" title="Chambre 573/9, 1997" aria-label="Source 25, Chambre 573/9, 1997">25</a></sup>.
+Devant la commission d’enquête de 1997, l’ancien ministre de la Justice
+Melchior Wathelet a mis en cause le manque de transparence de la
+direction de la Sûreté sur ce
+dossier<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>.</p>
+<p>Pour l’affaire de Bonvoisin, l’épisode compte à trois titres.</p>
+<ul>
+<li>Il montre que le contournement des procédures internes n’était pas
+un accident isolé. Le même service, à la même époque, menait une
+opération sensible dont sa direction, selon un ancien ministre, n’a pas
+rendu compte avec franchise.</li>
+<li>Il a fourni au baron un adversaire commode. Smets devient, avec
+Raes, la cible de sa plainte de 1983.</li>
+<li>Il a été enrôlé dans des récits opposés. Pour les uns, le scandale
+WNP aurait étouffé une enquête sérieuse sur le financement de l’extrême
+droite<sup class="src"><a href="#s-teacher" title="Teacher, Rogue Agents" aria-label="Source 14, Teacher, Rogue Agents">14</a></sup> ;
+pour les autres, il prouve que la Sûreté fabriquait l’extrême droite
+qu’elle dénonçait.</li>
+</ul>
+<p>Le rapport du Sénat sur Gladio ne trouve pas de lien structurel entre
+le PIO et le
+WNP<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.
+Aucune source officielle consultée n’établit de lien direct entre le WNP
+et de Bonvoisin.</p>
+<h1 id="troisième-partie.-les-prétoires">Troisième partie. Les
+prétoires</h1>
+<h2 id="la-plainte-contre-la-sûreté-1983-1992">9. La plainte contre la
+Sûreté (1983-1992)</h2>
+<p>Le 23 février 1983, Benoît de Bonvoisin porte plainte contre
+l’administrateur général de la Sûreté et contre un fonctionnaire du
+service, désignés par leurs initiales dans la décision de Strasbourg et
+identifiés par la presse comme Albert Raes et Christian
+Smets<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a>,
+<a href="#s-detijd1996" title="De Tijd, 18 mai 1996" aria-label="Source 8, De Tijd, 18 mai 1996">8</a></sup>.
+Le 8 mars, il assigne l’État belge en réparation de l’atteinte à son
+honneur et réclame 100 millions de francs, près de 2,5 millions
+d’euros<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.</p>
+<p>Le site de sa défense donne une autre date pour la plainte, le 4 mars
+1983, et un forum une troisième, le 18
+mai<sup class="src"><a href="#s-sitebdb" title="benoitdebonvoisin.com" aria-label="Source 22, benoitdebonvoisin.com">22</a>,
+<a href="#s-forumbvn" title="Forum Bende van Nijvel" aria-label="Source 26, Forum Bende van Nijvel">26</a></sup>.
+La décision de la Cour européenne, fondée sur les pièces des parties,
+est plus fiable. Les écarts peuvent venir de la distinction entre le
+dépôt d’une plainte et la constitution de partie civile.</p>
+<p>L’instruction dure neuf ans. Le <strong>12 mars 1992</strong>, la
+chambre des mises en accusation de Bruxelles prononce un non-lieu. Le
+<strong>18 novembre 1992</strong>, la Cour de cassation rejette le
+pourvoi du baron, et le non-lieu devient
+définitif<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.</p>
+<p>Que signifie-t-il ? Le CRISP y lit la confirmation des liens du baron
+avec l’extrême
+droite<sup class="src"><a href="#s-crisp1350" title="CRISP, CH 1350" aria-label="Source 12, CRISP, CH 1350">12</a></sup>.
+Ses défenseurs y voient un déni de justice et s’appuient sur une
+consultation sévère du professeur Bernard Bouloc, de
+1994<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+Faute d’avoir lu l’arrêt, il faut s’en tenir à sa portée juridique : il
+n’y avait pas de charges suffisantes pour renvoyer Raes et Smets devant
+un tribunal. Un non-lieu pénal ne dit pas que la note était correcte. Il
+est parfaitement compatible avec la faute civile reconnue vingt-huit ans
+plus tard, qui n’exige ni intention ni infraction.</p>
+<p>En 2006, le baron ouvre un second front avec sa plainte au Comité R.
+En novembre 2007, la presse annonce que le parquet de Bruxelles a ouvert
+une information visant d’anciens responsables de la Sûreté pour calomnie
+et
+diffamation<sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.
+Aucune suite n’a été trouvée.</p>
+<h2 id="pdg-et-cidep-dix-neuf-ans-de-procédure">10. PDG et CIDEP :
+dix-neuf ans de procédure</h2>
+<p>C’est le cœur du volet pénal, et le plus embrouillé dans la
+littérature. La décision de la Cour européenne de 2002 permet pour la
+première fois d’en donner une chronologie
+sûre<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.</p>
+<h3 id="deux-dossiers">Deux dossiers</h3>
+<p><strong>PDG</strong> est le plus ancien. L’instruction s’ouvre après
+la dénonciation fiscale du 10 avril 1981 et porte sur des faits commis à
+partir de 1974. La société est déclarée en faillite le 8 novembre 1984.
+En décembre 1989, le baron et deux autres personnes sont renvoyés devant
+le tribunal correctionnel pour 53 infractions.</p>
+<p><strong>CIDEP</strong> naît en février 1990 et concerne
+principalement des faux et usages de faux. Le baron est détenu du 26
+avril au 13 juin 1990. Il est renvoyé devant le tribunal en 1992 avec
+cinq coprévenus. La citation de 1994 vise 87 infractions.</p>
+<h3 id="le-procès-bloqué-par-la-plainte">Le procès bloqué par la
+plainte</h3>
+<p>En janvier 1991, le procès PDG s’ouvre et tourne court. La défense
+plaide que les poursuites financières et l’affaire de la note forment un
+tout. Michel Bouffioux relève à l’époque l’enjeu de cette stratégie : si
+le tribunal admet la connexité, il ne peut plus juger PDG au
+fond<sup class="src"><a href="#s-bouffioux" title="Bouffioux, 1991" aria-label="Source 27, Bouffioux, 1991">27</a></sup>.
+Le 13 mars 1991, le tribunal sursoit à statuer jusqu’à la fin de la
+procédure contre la
+Sûreté<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.</p>
+<p>Quatre ans plus tard, le même mécanisme joue dans l’autre sens. Le 15
+septembre 1995, le juge civil, saisi depuis 1983 de l’action contre
+l’État, sursoit à son tour, en attendant l’issue des poursuites
+PDG<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.</p>
+<blockquote>
+<p>Le pénal attendait la plainte, puis le civil attendait le pénal.
+Pendant près de vingt ans, chaque dossier a servi de raison pour ne pas
+juger l’autre.</p>
+</blockquote>
+<p>Le baron se plaindra de cette lenteur à Strasbourg. Il y a contribué
+par ses propres recours, comme c’était son droit, mais l’État avait le
+devoir de juger, et il ne l’a pas fait à temps.</p>
+<h3 id="condamné-condamné-cassé-acquitté">Condamné, condamné, cassé,
+acquitté</h3>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Juridiction</th>
+<th>Décision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7 juin 1995</td>
+<td>Tribunal correctionnel de Bruxelles</td>
+<td>Trois ans de prison, PDG et CIDEP joints</td>
+</tr>
+<tr class="even">
+<td>31 octobre 1996</td>
+<td>Cour d’appel de Bruxelles</td>
+<td>Cinq ans, par défaut, avec arrestation immédiate</td>
+</tr>
+<tr class="odd">
+<td>Novembre 1996</td>
+<td></td>
+<td>Incarcération, largement couverte par la
+presse<sup class="src"><a href="#s-libe1996" title="Libération, 4 nov. 1996" aria-label="Source 28, Libération, 4 nov. 1996">28</a></sup></td>
+</tr>
+<tr class="even">
+<td>18 avril 1997</td>
+<td>Cour d’appel de Bruxelles, sur opposition</td>
+<td>Acquittement partiel, trois ans pour le reste</td>
+</tr>
+<tr class="odd">
+<td>12 novembre 1997</td>
+<td>Cour de cassation</td>
+<td>Cassation, sauf les acquittements ; renvoi à Mons</td>
+</tr>
+<tr class="even">
+<td>12 mai 2000</td>
+<td>Cour d’appel de Mons</td>
+<td>PDG : prescription. CIDEP : acquittement</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Source :<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>,
+sauf mention contraire.</em></p>
+<p>La cassation de 1997 n’a rien d’un détail de forme. L’arrêt
+bruxellois s’était appuyé sur une correspondance entre le baron et un
+ancien avocat, couverte par le secret professionnel. C’est une garantie
+fondamentale de la défense qui avait été méconnue.</p>
+<p>L’arrêt de Mons doit être lu avec la même attention.</p>
+<ul>
+<li><strong>Dans PDG</strong>, l’action publique est éteinte : le
+dernier fait remonte au 12 septembre 1985 et le délai est dépassé. La
+cour ne dit pas que les faits n’ont pas eu lieu.</li>
+<li><strong>Dans CIDEP</strong>, la prescription n’est pas acquise. La
+cour examine le fond et acquitte faute de preuves suffisantes, en
+relevant l’effet du temps écoulé. C’est un acquittement plein et
+entier.</li>
+</ul>
+<p>Parler d’« acquittement général », comme le font plusieurs notices,
+est inexact pour PDG. Parler d’une affaire « enterrée par la
+prescription » est inexact pour CIDEP. Il n’y a, dans les deux cas,
+aucune condamnation subsistante.</p>
+<h3 id="après-mons">Après Mons</h3>
+<p>L’arrêt de Mons ne met pas fin au combat. Le 28 février 2002, le
+baron dépose plainte contre X pour faux et usage de faux, X devant être
+un magistrat. <em>La Dernière Heure</em>, qui le suit avec sympathie,
+décrit un homme décidé à démontrer que des « coalitions de
+fonctionnaires » fabriquent des
+coupables<sup class="src"><a href="#s-dh2002" title="La DH, 2002" aria-label="Source 29, La DH, 2002">29</a></sup>.
+L’expression, qui renvoie à une infraction du Code pénal, revient dans
+tous ses écrits. C’est le vocabulaire d’un justiciable qui ne se
+contente plus d’être acquitté et veut que ses accusateurs soient jugés.
+Aucune suite pénale à cette plainte n’a été trouvée.</p>
+<h3 id="larrêt-fantôme-de-1997">L’arrêt fantôme de 1997</h3>
+<p>Un effet secondaire de cette chronologie semble être passé inaperçu.
+L’annexe 573/11 du rapport parlementaire sur les tueries du Brabant
+consacre plusieurs pages à l’arrêt bruxellois du 18 avril 1997. Elle en
+retient que la cour a jugé incohérente et non vérifiée la thèse d’une
+« association de malfaiteurs » réunissant ministres, magistrats et
+gendarmes contre le baron, et qu’elle a décrit plus de quinze ans de
+comportements
+illégaux<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>.
+Le document note correctement qu’un pourvoi est pendant.</p>
+<p>Le rapport principal est déposé le 14 octobre
+1997<sup class="src"><a href="#s-ch573-8" title="Chambre 573/8, 1997" aria-label="Source 30, Chambre 573/8, 1997">30</a></sup>.
+La Cour de cassation casse l’arrêt le 12 novembre. Moins d’un mois plus
+tard, une source officielle encore citée reposait donc sur une décision
+annulée dans l’essentiel de ses condamnations. L’appréciation de la cour
+de Bruxelles garde une valeur historique : elle montre ce que des juges
+pensaient en avril 1997. Elle n’a plus d’autorité judiciaire. Tout
+auteur qui cite l’annexe devrait le préciser.</p>
+<h2 id="les-autres-dossiers">11. Les autres dossiers</h2>
+<p>Les adversaires du baron aiment allonger la liste, ses partisans
+l’omettre. Voici ce qu’on peut dire de chacun.</p>
+<p><strong>L’affaire Sophie Barat.</strong> Au début de 1995, on
+retrouve chez de Bonvoisin le masque mortuaire et un moulage en argent
+des mains de sainte Madeleine-Sophie Barat, volés dans un couvent de
+Jette. En février 1996, le tribunal correctionnel de Bruxelles le
+condamne à six mois de prison et 1 000 francs d’amende pour recel.
+Plusieurs textes s’arrêtent là. Or Wikipédia en français,
+<em>L’Avenir</em> et <em>La DH</em> indiquent qu’il a ensuite été
+<strong>relaxé en
+appel</strong><sup class="src"><a href="#s-wikifr" title="Wikipédia (fr)" aria-label="Source 18, Wikipédia (fr)">18</a>,
+<a href="#s-lavenir2023" title="L&#x27;Avenir, 20 avr. 2023" aria-label="Source 31, L&#x27;Avenir, 20 avr. 2023">31</a></sup>.
+La date de cet arrêt n’a pas été trouvée. Tant qu’il n’est pas
+contredit, la condamnation ne peut pas être opposée au baron.</p>
+<p><strong>La Boomse Metaalwerken.</strong> Après la faillite
+frauduleuse de cette entreprise, il aurait été frappé en 1984 d’une
+interdiction d’exercer des activités
+commerciales<sup class="src"><a href="#s-wikide" title="Wikipédia (de)" aria-label="Source 6, Wikipédia (de)">6</a>,
+<a href="#s-lavenir2023" title="L&#x27;Avenir, 20 avr. 2023" aria-label="Source 31, L&#x27;Avenir, 20 avr. 2023">31</a></sup>.
+Wikipédia en anglais affirme qu’il en a été blanchi en mai
+2000<sup class="src"><a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup>,
+ce qui ressemble à une confusion avec l’arrêt de Mons, qui portait sur
+d’autres faits. <strong>Point non résolu</strong> : aucune décision n’a
+été consultée.</p>
+<p><strong>Les horodateurs de Liège.</strong> Son nom apparaît au début
+des années 1990 dans une affaire de marché public de
+parcmètres<sup class="src"><a href="#s-wikide" title="Wikipédia (de)" aria-label="Source 6, Wikipédia (de)">6</a></sup>.
+<em>L’Éventail</em> range l’accusation parmi celles qui ont été
+écartées<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.
+Aucune condamnation n’a été trouvée.</p>
+<p><strong>La faillite LMCI.</strong> Le site de défense dénonce une
+faillite prononcée d’office en 1978, confirmée en 1984, et la
+disparition d’une pièce à
+décharge<sup class="src"><a href="#s-sitebdb" title="benoitdebonvoisin.com" aria-label="Source 22, benoitdebonvoisin.com">22</a></sup>.
+Seule la défense documente cet épisode.</p>
+<p>Au terme de cet inventaire, l’affirmation selon laquelle toutes les
+accusations auraient été réduites à néant par la justice reste
+excessive : une prescription ne réduit rien à néant, et l’interdiction
+de 1984 n’est pas éclaircie. Mais la liste de condamnations que l’on
+oppose souvent au baron fond elle aussi dès qu’on suit chaque dossier
+jusqu’au bout.</p>
+<h2 id="strasbourg-trois-fois">12. Strasbourg, trois fois</h2>
+<p>Les synthèses disponibles ignorent ce volet ou le mentionnent sans
+l’expliquer.</p>
+<p><strong>Première requête (no 16392/90).</strong> Introduite en 1990,
+elle est examinée par la Commission européenne des droits de l’homme,
+qui rend une décision le 13 avril
+1994<sup class="src"><a href="#s-comedh1994" title="Commission EDH, 13 avr. 1994" aria-label="Source 32, Commission EDH, 13 avr. 1994">32</a>,
+<a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.
+Son dispositif complet n’a pas pu être relu. On sait que le baron en a
+contesté le résultat, ce qui indique qu’elle ne lui a pas donné
+satisfaction.</p>
+<p><strong>Deuxième et troisième requêtes (nos 39439/98 et
+49528/99).</strong> Elles dénoncent sur la base de l’article 6 la durée
+de la procédure civile contre l’État et celle des procédures pénales, et
+sur la base de l’article 7 une loi de 1993 qui allongeait les délais de
+prescription. Le grief de durée n’avait rien de fantaisiste. Une
+instance civile ouverte en 1983 et toujours pendante quinze ans plus
+tard se défend mal devant la Cour.</p>
+<p>Il n’y a pourtant pas eu d’arrêt. Le <strong>7 novembre
+2002</strong>, la Cour joint les requêtes et les <strong>raye du
+rôle</strong>. Malgré plusieurs rappels en 2001 et 2002, le requérant
+n’avait pas fourni les documents demandés. La Cour y voit un désistement
+implicite ou un refus de coopérer et estime que rien n’impose de
+poursuivre
+l’examen<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.</p>
+<p>La Belgique n’a donc été ni condamnée ni blanchie à Strasbourg. Un
+homme qui a plaidé pendant quarante ans a laissé s’éteindre, faute de
+répondre au courrier, celui de ses recours qui paraissait le plus
+solide. Les sources ne disent pas pourquoi.</p>
+<h2 id="les-faux-du-kgb">13. Les faux du KGB</h2>
+<p>Le 30 mai 1995, à huit jours du jugement dans l’affaire PDG-CIDEP, la
+défense du baron dépose des pièces nouvelles et demande la réouverture
+des débats. Elles présentent Albert Raes et des magistrats comme
+rémunérés par le
+KGB<sup class="src"><a href="#s-lavenir2008" title="L&#x27;Avenir, 12 févr. 2008" aria-label="Source 33, L&#x27;Avenir, 12 févr. 2008">33</a></sup>.
+Si elles étaient vraies, toute l’histoire basculait : le chef de la
+Sûreté aurait été un agent soviétique, et la note de 1981 une opération
+de déstabilisation contre un anticommuniste.</p>
+<p>Elles étaient fausses. Le <strong>10 novembre 2009</strong>, la 54e
+chambre du tribunal correctionnel de Bruxelles condamne Eric Van de
+Weghe, ancien informateur, à six mois de prison, et Christian Amory,
+ancien gendarme, à deux mois avec sursis. Albert Raes obtient
+4 000 euros pour dommage moral. Selon le compte rendu du <em>Soir</em>,
+le tribunal retient que les documents ont été fournis en connaissance de
+cause, qu’Amory a reconnu en avoir confectionné à la demande du baron,
+et que celui-ci s’en est servi contre
+Raes<sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.</p>
+<p>Le baron comparaissait à leurs côtés. Son cas a été disjoint en
+raison de son état de santé après l’accident cérébral de l’automne
+2008<sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.
+<strong>Il n’a pas été jugé.</strong> Les constats du tribunal à son
+sujet ont été faits dans une décision qui ne le condamnait pas, et à
+laquelle il n’a pas pu répondre. Les deux condamnés auraient fait
+appel<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>,
+et l’issue n’a pas été retrouvée. Une notice évoque un juge « d’appel »
+pour la décision de
+2009<sup class="src"><a href="#s-wikinl" title="Wikipédia (nl)" aria-label="Source 34, Wikipédia (nl)">34</a></sup>,
+mais la mention de la 54e chambre du tribunal correctionnel
+l’exclut.</p>
+<p>Sa défense présente l’épisode comme un piège : on lui aurait fait
+parvenir des faux pour le
+discréditer<sup class="src"><a href="#s-sitebdb" title="benoitdebonvoisin.com" aria-label="Source 22, benoitdebonvoisin.com">22</a></sup>.
+La thèse n’est pas absurde en soi, des intermédiaires douteux ayant pu
+vendre à un homme obsédé par son affaire ce qu’il désirait croire. Elle
+se heurte à l’aveu rapporté d’Amory, qui parle d’une commande.</p>
+<p>La symétrie est frappante. En 1981, un service d’État transmet comme
+certain ce qu’il n’a pas vérifié. En 1995, sa victime transmet à la
+justice, comme certain, ce qui se révélera fabriqué. Les deux gestes ne
+se compensent pas. Le premier émane d’une autorité publique et a été
+définitivement jugé ; le second émane d’un particulier, qui ne l’a pas
+été. Mais aucun récit honnête ne peut raconter l’un sans l’autre.</p>
+<h1 id="quatrième-partie.-les-ombres">Quatrième partie. Les ombres</h1>
+<h2 id="comment-un-nom-devient-une-explication">14. Comment un nom
+devient une explication</h2>
+<p>Entre 1982 et 1985, les tueurs du Brabant font 28 morts. Personne
+n’est condamné. En 1990, la Belgique apprend l’existence d’un réseau
+clandestin lié à l’OTAN. En 1996, l’affaire Dutroux détruit ce qui
+restait de confiance dans la justice. À chaque fois, le nom de Benoît de
+Bonvoisin réapparaît.</p>
+<p>Le mécanisme se comprend. Le baron avait un surnom, un château, un
+ministre pour ami, une revue d’extrême droite, une société au
+financement opaque et un contentieux avec les services secrets. Il
+offrait un visage à des soupçons qui n’en avaient pas. La note de 1981 a
+joué un rôle précis dans cette mécanique : elle a donné une origine
+officielle à ce qui, sinon, serait resté une rumeur. Une fois
+l’indicatif installé dans un document ministériel, les hypothèses
+suivantes ont pu s’y adosser.</p>
+<h3 id="les-tueries-du-brabant">Les tueries du Brabant</h3>
+<p>La piste a été examinée. Une annexe du rapport parlementaire de 1997
+juge même indéfendable la thèse, courante dans la presse jusqu’en
+1995-1996, selon laquelle la piste de l’extrême droite aurait été
+négligée : à Nivelles, à Charleroi et à Termonde, les enquêteurs ont
+travaillé sur le WNP, Bougerol et le PIO, Gladio, les clubs de tir et
+d’anciens
+gendarmes<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>.</p>
+<p>Les gendarmes Bihay et Balfroid ont entendu le baron, vers minuit,
+tout en doutant de la fiabilité de ses
+informations<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>.
+C’est comme informateur, et non comme suspect, qu’il apparaît dans cet
+épisode. En 1996, il affirmait encore qu’une puissance occulte avait
+torpillé les enquêtes, sans préciser ses
+sources<sup class="src"><a href="#s-detijd1996" title="De Tijd, 18 mai 1996" aria-label="Source 8, De Tijd, 18 mai 1996">8</a></sup>.</p>
+<p>La pièce la plus sérieuse est un rapport de mars 1991, signé par le
+substitut <strong>Jean-François Godbille</strong>, de la section
+financière du parquet de Bruxelles. En dix-neuf pages, centrées sur la
+société CIDEP, il reliait des administrateurs, des victimes des tueries,
+des contacts d’extrême droite et un réseau criminel supposé. La
+commission l’a fait évaluer. Les magistrats consultés y ont vu une
+synthèse et des hypothèses de travail, non des éléments vérifiés.
+L’annexe conclut que cette vision manque de fondement empirique solide
+au regard des enquêtes de Nivelles et de Charleroi, tout en y voyant une
+incitation utile à étudier la criminalité
+organisée<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>.</p>
+<p>La conclusion générale est nette : aucun élément sérieux ne confirme
+l’implication d’une organisation d’extrême droite classique dans les
+tueries. Albert Raes était arrivé au même
+résultat<sup class="src"><a href="#s-ch573-11" title="Chambre 573/11, 1997" aria-label="Source 24, Chambre 573/11, 1997">24</a></sup>,
+et la Sûreté avait toujours soutenu n’avoir relevé aucune
+connexion<sup class="src"><a href="#s-ch573-10" title="Chambre 573/10, 1997" aria-label="Source 35, Chambre 573/10, 1997">35</a></sup>.
+Il y a là une ironie que peu d’auteurs relèvent : sur ce point, le
+service que le baron accusait d’avoir fabriqué sa réputation a tenu une
+position qui le mettait hors de cause.</p>
+<p>La suite ne modifie pas le tableau. Le parquet fédéral annonce la
+clôture de l’enquête le 28 juin 2024. De nouveaux devoirs sont ensuite
+ordonnés sur une piste
+française<sup class="src"><a href="#s-bx1" title="BX1, 2024-2025" aria-label="Source 36, BX1, 2024-2025">36</a></sup>.
+Au 1er août 2026, les comparaisons d’ADN liées à cette piste étaient
+négatives<sup class="src"><a href="#s-brabant2026" title="Le Quotidien, août 2026" aria-label="Source 37, Le Quotidien, août 2026">37</a></sup>.
+Aucun de ces développements ne concerne le baron.</p>
+<h3 id="gladio">Gladio</h3>
+<p>La commission du Sénat a confirmé en 1991 l’existence de deux
+branches belges du <em>stay-behind</em>, l’une militaire (SDRA VIII),
+l’autre civile (STC/Mob). Elle n’a pas trouvé de preuve d’un lien
+structurel avec le
+PIO<sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup>.
+Hervé Hasquin, l’un des deux rapporteurs, estimait en 2016 que le mythe
+s’était dégonflé au fil des
+travaux<sup class="src"><a href="#s-dailyscience" title="Daily Science, 2016" aria-label="Source 38, Daily Science, 2016">38</a></sup>.</p>
+<p>Des auteurs comme Hugo Gijsels ou David Teacher ont proposé une
+lecture plus large, où le PIO, le CEPIC et le baron s’inscrivent dans
+une stratégie de la
+tension<sup class="src"><a href="#s-gijsels" title="Gijsels, 1990-1991" aria-label="Source 39, Gijsels, 1990-1991">39</a>,
+<a href="#s-teacher" title="Teacher, Rogue Agents" aria-label="Source 14, Teacher, Rogue Agents">14</a></sup>.
+Cette lecture a le mérite de poser des questions que les archives
+fermées empêchent de clore. Elle reste une interprétation, et elle a
+souvent été recopiée comme un constat.</p>
+<h3 id="les-dossiers-x">Les dossiers X</h3>
+<p>Pendant l’instruction de l’affaire Dutroux, des témoins désignés par
+la lettre X ont mis en cause de nombreuses personnalités, dont le baron.
+Il n’a <strong>jamais été inculpé</strong> à ce titre, et aucune
+juridiction n’a retenu ces
+accusations<sup class="src"><a href="#s-wikide" title="Wikipédia (de)" aria-label="Source 6, Wikipédia (de)">6</a>,
+<a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup>.
+Leur contenu n’est pas reproduit ici. Il s’agit d’imputations d’une
+extrême gravité, non établies, visant une personne vivante, et leur
+répétition n’apporte rien à la connaissance de l’affaire. Le fait
+historique pertinent est leur existence et leur usage : des sites les
+présentent comme des certitudes, en les raccordant au « baron noir » de
+1981. Une présomption mal écrite sert de fondation à une accusation sans
+preuve.</p>
+<h3 id="les-ballets-roses-le-coup-détat-le-reste">Les ballets roses, le
+coup d’État, le reste</h3>
+<p>Le même constat vaut pour les « ballets roses », pour le projet de
+putsch de 1973 que certains auteurs lui associent, et pour l’enlèvement
+de Paul Vanden Boeynants en 1989. Aucune source judiciaire ou
+parlementaire consultée ne l’y implique.</p>
+<h3 id="ce-que-labsence-de-preuve-permet-de-dire">Ce que l’absence de
+preuve permet de dire</h3>
+<p>« Aucune inculpation » ne veut pas dire « innocence démontrée ». Dans
+une enquête non résolue, on ne peut pas prouver le négatif. Mais la
+charge n’est pas égale. Celui qui affirme doit montrer, et depuis
+quarante ans personne n’a montré. La formule juste est donc : <em>mis en
+cause par des auteurs et des témoins, jamais inculpé, aucun élément
+probant rendu public</em>. Elle est moins romanesque que les deux
+autres, et elle a l’avantage d’être exacte.</p>
+<h1 id="cinquième-partie.-les-excuses">Cinquième partie. Les
+excuses</h1>
+<h2 id="quarante-ans-pour-une-lettre">15. Quarante ans pour une
+lettre</h2>
+<p>Le rapport du Comité R relance le front civil. En décembre 2011, le
+baron réclame à l’État 6,25 millions
+d’euros<sup class="src"><a href="#s-rtbf2011" title="RTBF, déc. 2011" aria-label="Source 40, RTBF, déc. 2011">40</a></sup>.
+On date souvent de là le début du procès. C’est oublier l’assignation du
+8 mars 1983, suspendue en
+1995<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup>.
+Les sources ne précisent pas si l’action de 2011 en est la reprise ou
+une instance nouvelle. Dans les deux cas, la demande a la même cause :
+la note de mai 1981.</p>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Décision</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tribunal de première instance de Bruxelles, 2012 ou janvier
+2013</td>
+<td>100 000 euros de dommage moral ; l’État fait appel</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-levif2013" title="Le Vif, 21 janv. 2013" aria-label="Source 41, Le Vif, 21 janv. 2013">41</a>,
+<a href="#s-senat-7917" title="Sénat, question 5-7917" aria-label="Source 42, Sénat, question 5-7917">42</a></sup></td>
+</tr>
+<tr class="even">
+<td>Cour d’appel de Bruxelles</td>
+<td>Le baron n’était pas valablement représenté par son administrateur
+provisoire</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Cour de cassation</td>
+<td>Cassation, renvoi à Mons</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="even">
+<td>Cour d’appel de Mons, 16 juillet 2020</td>
+<td>L’État est responsable : 25 000 euros, mais pas d’excuses</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Cour de cassation, 26 novembre 2021</td>
+<td>Cassation sur le refus des excuses</td>
+<td><sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup></td>
+</tr>
+<tr class="even">
+<td>Cour d’appel de Liège, 14 novembre 2023</td>
+<td>15 000 euros et lettre d’excuses, sous astreinte</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a>,
+<a href="#s-juristenkrant" title="De Juristenkrant, 2024" aria-label="Source 43, De Juristenkrant, 2024">43</a></sup></td>
+</tr>
+<tr class="odd">
+<td>28 mars 2024</td>
+<td>Le délai de pourvoi de l’État expire</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>Deux choses frappent dans ce tableau.</p>
+<p><strong>Les montants fondent.</strong> Le baron demandait des
+millions. Il obtient 100 000 euros, puis 25 000, puis 15 000.
+<em>L’Éventail</em> parle d’un euro
+symbolique<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>,
+ce qui est inexact, mais l’esprit est juste : au bout du compte,
+l’argent n’est plus l’essentiel. On peut penser que la cour de Liège a
+réduit la somme parce que les excuses réparaient désormais une partie du
+dommage. Cette explication est cohérente avec le raisonnement de la Cour
+de cassation, mais seul le texte de l’arrêt permettrait de la
+confirmer.</p>
+<p><strong>Mons et Liège ne se contredisent pas.</strong> Des textes sur
+l’affaire traitent les deux cours comme des attributions concurrentes
+d’une même décision, ou prêtent à Mons les excuses ordonnées par Liège.
+Il y a eu deux arrêts, séparés par une cassation. Le premier a refusé ce
+que le second a accordé.</p>
+<h3 id="le-contenu-de-la-lettre">Le contenu de la lettre</h3>
+<p>La lettre doit être signée par le ministre de la Justice et par
+l’administratrice générale de la Sûreté. L’État s’y excuse d’avoir
+rédigé une note contenant « des informations non vérifiées, et partant
+non démontrées », associant le baron à des mouvements d’extrême droite,
+et de l’atteinte portée à son honneur. À défaut d’envoi dans le mois,
+une astreinte de 500 euros par jour s’applique, plafonnée à
+15 000 euros<sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup>.</p>
+<p>La cour en a aussi fixé les limites. Les excuses ne portent que sur
+la rédaction de la note du 11 mai 1981 et ne rendent pas l’État
+responsable d’autres
+faits<sup class="src"><a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a></sup>.
+Trois choses n’y figurent donc pas : la reconnaissance d’un complot, la
+déclaration que le baron n’avait aucun lien avec l’extrême droite, une
+appréciation des poursuites pénales. <em>La Libre</em> titre que le
+baron « restaure son honneur » ; l’arrêt dit plus sobrement que l’État
+l’a atteint sans preuve.</p>
+<p>L’envoi effectif de la lettre n’est documenté par aucune source
+consultée.</p>
+<h3 id="les-autres-combats">Les autres combats</h3>
+<p>Le baron et ses représentants ont aussi attaqué des médias et des
+auteurs, avec des succès divers. L’un de ces procès a fait jurisprudence
+à son détriment. En 2020, il réclame des dommages et intérêts à
+l’Université de Gand et à un ancien étudiant pour un mémoire de master
+consacré au WNP. Le 23 octobre 2020, le tribunal rejette la demande au
+nom de la liberté académique, et la cour d’appel saisie ensuite confirme
+le rejet. Le juriste Dirk Voorhoof y voit des traits de
+procédure-bâillon<sup class="src"><a href="#s-voorhoof" title="Voorhoof, SLAPP" aria-label="Source 44, Voorhoof, SLAPP">44</a></sup>.</p>
+<p>L’année 2020 résume l’affaire. En juillet, une cour reconnaît que
+l’État a nui au baron en affirmant sans vérifier. En octobre, un
+tribunal refuse de sanctionner un mémoire universitaire.</p>
+<h2 id="un-juge-peut-il-ordonner-des-excuses">16. Un juge peut-il
+ordonner des excuses ?</h2>
+<p>L’affaire de Bonvoisin a laissé une trace en droit qui dépasse son
+objet. L’arrêt de la Cour de cassation du 26 novembre 2021 (C.20.0578.F)
+est commenté comme une étape dans la reconnaissance des <strong>excuses
+comme mode de
+réparation</strong><sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup>.</p>
+<p>Le raisonnement est le suivant. En droit belge de la responsabilité,
+la réparation en nature est le mode normal d’indemnisation. Le juge doit
+l’accorder quand la victime la demande, qu’elle est possible et qu’elle
+n’est pas abusive. La cour de Mons avait refusé les excuses au motif que
+le dommage moral était déjà couvert par une somme d’argent. La Cour de
+cassation juge ce motif insuffisant : on ne peut pas écarter la
+réparation en nature simplement parce que l’on a déjà
+payé<sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup>.</p>
+<p>Le juriste Sébastien De Rey note que la Cour ne proclame pas
+expressément qu’un juge peut imposer des excuses, mais l’admet
+implicitement. L’analyse souligne aussi le problème que cela pose.
+Contraindre quelqu’un à s’excuser touche à sa liberté d’expression,
+protégée par l’article 10 de la Convention européenne. Il faut donc une
+mise en balance, qui tienne compte de la gravité de l’atteinte, de
+l’intention, et de la qualité de l’auteur, personne privée ou autorité
+publique<sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup>.</p>
+<p>Ce dernier critère explique sans doute que l’innovation soit venue
+d’une affaire contre l’État. Une autorité publique n’a pas de conscience
+à forcer. Quand elle s’excuse, elle ne confesse rien : elle rectifie,
+avec la même signature officielle que celle qui avait causé le dommage.
+En 1981, une note portait l’autorité du ministre et de la Sûreté. En
+2023, la cour a exigé que la lettre porte la signature des deux mêmes
+fonctions.</p>
+<h2 id="contrôler-ceux-qui-savent">17. Contrôler ceux qui savent</h2>
+<p>Quel est le poids de l’affaire dans la transformation du
+renseignement belge ? On lit parfois qu’elle en aurait été
+l’accélérateur. Les sources consultées ne permettent pas de l’affirmer.
+La loi du 18 juillet 1991, qui crée les Comités P et R, répond d’abord
+aux tueries du Brabant, au scandale du WNP et à la révélation de Gladio.
+Le CRISP a retracé les tensions qui ont encore opposé le Comité et la
+Sûreté avant le vote de la loi de
+1998<sup class="src"><a href="#s-crisp1999" title="CRISP, 1999/35" aria-label="Source 45, CRISP, 1999/35">45</a></sup>.
+L’affaire de la note appartient à ce climat ; aucun texte trouvé n’en
+fait la cause.</p>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Année</th>
+<th>Étape</th>
+<th>Ce qu’elle aurait changé en 1981</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1991</td>
+<td>Création du Comité permanent R</td>
+<td>Un organe extérieur aurait pu être saisi aussitôt</td>
+</tr>
+<tr class="even">
+<td>1998</td>
+<td>Loi organique des services de renseignement</td>
+<td>Les missions et le cadre de transmission auraient été définis</td>
+</tr>
+<tr class="odd">
+<td>2010</td>
+<td>Encadrement des méthodes particulières de recueil</td>
+<td>Certaines formes de surveillance auraient dû être autorisées et
+contrôlées</td>
+</tr>
+<tr class="even">
+<td>2018</td>
+<td>Contrôle des traitements de données par le Comité R</td>
+<td>La personne fichée aurait disposé d’une voie de recours
+indirecte</td>
+</tr>
+<tr class="odd">
+<td>2022-2023</td>
+<td>Canal externe pour les lanceurs d’alerte</td>
+<td>Un agent témoin de la réécriture aurait pu la signaler</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Étapes législatives
+d’après<sup class="src"><a href="#s-comiter-hist" title="Comité R, historique" aria-label="Source 15, Comité R, historique">15</a></sup>.
+La troisième colonne est une lecture de l’auteur.</em></p>
+<p>La relation est plus nette dans l’autre sens. Ce n’est pas l’affaire
+qui a créé le contrôle, c’est le contrôle qui a permis d’éclairer
+l’affaire. Sans le Comité R, il n’y aurait pas eu de constat officiel
+sur la réécriture ni, selon toute vraisemblance, de victoire civile. Il
+a aussi montré ses limites. Il a mis trois ans à conclure. En mai 2009,
+un député flamand, qui disait l’enquête close depuis trois ans,
+s’étonnait à la Chambre que le Parlement n’ait rien reçu, et le ministre
+renvoyait la question au
+Comité<sup class="src"><a href="#s-ch-ic555" title="Chambre, 12 mai 2009" aria-label="Source 46, Chambre, 12 mai 2009">46</a></sup>.
+L’organe n’a pas pu citer d’anciens agents, ni obtenir du Sénat le
+procès-verbal d’une audition à huis clos.</p>
+<p>Deux recommandations tirées de ce dossier restent d’actualité. Le
+renseignement doit suivre la voie hiérarchique normale. Et il doit être
+analysé par des personnes expérimentées avant d’être transmis, afin de
+ne pas se réduire à des informations
+brutes<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a>,
+<a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup>.</p>
+<p>On peut en ajouter une troisième, que le dossier suggère sans que
+personne l’ait formulée ainsi. <strong>Un service qui transmet une
+évaluation devrait transmettre son degré de certitude dans une forme qui
+résiste à la réécriture.</strong> Beaucoup de services utilisent
+aujourd’hui des échelles normalisées de fiabilité. En 1981, toute
+l’incertitude du dossier tenait dans une désinence verbale, que
+n’importe qui pouvait changer au stylo.</p>
+<h1 id="sixième-partie.-bilan">Sixième partie. Bilan</h1>
+<h2 id="la-thèse-de-la-défense-dans-sa-version-la-plus-forte">18. La
+thèse de la défense, dans sa version la plus forte</h2>
+<p>Il est facile de réfuter la défense du baron en citant ses excès. Il
+est plus utile de la reconstruire en ne gardant que ce qui repose sur
+des pièces.</p>
+<ol type="1">
+<li><strong>Le moment est suspect.</strong> Le circuit parallèle
+apparaît à la fin de décembre 1980. Les moyens sont renforcés à
+l’approche de la commission Wijninckx. Philippe Moureaux est à la
+Justice depuis octobre 1980. Dans cet intervalle, un homme parmi
+d’autres devient la cible unique, et l’organe de contrôle, trente ans
+après, ne trouve pas
+pourquoi<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>.</li>
+<li><strong>Le texte a été durci par ceux qui savaient.</strong> La
+réécriture n’est pas une erreur de dactylographie : elle vient de la
+hiérarchie<sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup>.</li>
+<li><strong>Le dossier est vide là où il devrait être plein.</strong>
+Aucune pièce pour
+1970-1980<sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup>,
+alors que c’est la période des faits allégués.</li>
+<li><strong>Le mobile existe.</strong> Le baron était l’homme de Vanden
+Boeynants. L’ancien agent Robert Chevalier, que <em>De Tijd</em> cite en
+1996, écrit que des adversaires politiques de ce dernier ont visé son
+entourage, et que des informateurs d’extrême droite ne croyaient pas au
+financement par le
+baron<sup class="src"><a href="#s-chevalier" title="Chevalier" aria-label="Source 47, Chevalier">47</a>,
+<a href="#s-detijd1996" title="De Tijd, 18 mai 1996" aria-label="Source 8, De Tijd, 18 mai 1996">8</a></sup>.</li>
+<li><strong>La justice a mis quarante ans.</strong> Chaque suspension a
+prolongé l’effet de la note.</li>
+</ol>
+<p>Cet ensemble est sérieux. Il suffit à écarter l’idée d’une simple
+négligence. Suffit-il à établir un complot ? Non, pour trois raisons.
+D’abord, chacun de ces éléments s’explique aussi sans intention de nuire
+à la personne : une direction pressée de fournir une réponse à une
+commission parlementaire, un ministre qui veut du concret, un service
+qui n’a rien écrit sur dix ans et n’ose pas le dire. Ensuite, la défense
+s’appuie sur la réécriture pour affirmer que la note était fausse, alors
+que le Comité a constaté qu’elle n’était pas vérifiée. Enfin, elle a
+affaibli sa propre cause en 1995. À partir du moment où des faux entrent
+dans le dossier, chaque affirmation non prouvée venant du même camp
+demande une vérification.</p>
+<p>Le baron racontait à <em>Knack</em> avoir vécu en bons termes avec
+Raes jusqu’à la
+fuite<sup class="src"><a href="#s-knack" title="Knack, « De bedkruik »" aria-label="Source 48, Knack, « De bedkruik »">48</a></sup>.
+S’il dit vrai, le chef de la Sûreté aurait changé d’attitude en quelques
+mois. La question du mobile, qu’on la pose pour accuser ou pour
+disculper, reste la plus intéressante du dossier, et elle n’a pas de
+réponse documentée.</p>
+<h2 id="deux-légendes-à-lépreuve">19. Deux légendes à l’épreuve</h2>
+<h3 id="le-baron-noir">« Le baron noir »</h3>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Thèse</th>
+<th>Ce que montrent les pièces</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Il finançait le Front de la Jeunesse</td>
+<td>La note qui l’affirmait n’était pas vérifiée ; aucune juridiction ne
+l’a établi</td>
+<td>Non démontré</td>
+</tr>
+<tr class="even">
+<td>Il fréquentait l’extrême droite</td>
+<td>CRISP, commission Gladio et Comité R convergent sur des
+contacts</td>
+<td>Établi, étendue discutée</td>
+</tr>
+<tr class="odd">
+<td>Il finançait une officine de renseignement militaire</td>
+<td>PDG finançait le PIO ; son contrôle de PDG est écrit au
+conditionnel</td>
+<td>Partiellement établi</td>
+</tr>
+<tr class="even">
+<td>Il participait à Gladio</td>
+<td>Pas de lien structurel entre PIO et stay-behind selon le Sénat</td>
+<td>Non étayé</td>
+</tr>
+<tr class="odd">
+<td>Il était derrière les tueries du Brabant</td>
+<td>Piste examinée, aucun élément probant, aucune inculpation</td>
+<td>Non étayé</td>
+</tr>
+<tr class="even">
+<td>C’est un délinquant financier avéré</td>
+<td>Condamnations annulées, puis acquittement et prescription</td>
+<td>Faux en droit</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="le-dreyfus-belge">« Le Dreyfus belge »</h3>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Thèse</th>
+<th>Ce que montrent les pièces</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>La note était fautive</td>
+<td>Mons 2020, Liège 2023, Comité R 2009</td>
+<td>Établi</td>
+</tr>
+<tr class="even">
+<td>La note était un faux</td>
+<td>Le document était authentique ; son contenu n’était pas vérifié</td>
+<td>Inexact</td>
+</tr>
+<tr class="odd">
+<td>Il a été blanchi de tout</td>
+<td>Acquittement CIDEP, mais prescription PDG ; excuses limitées à la
+note</td>
+<td>Excessif</td>
+</tr>
+<tr class="even">
+<td>Raes et Moureaux ont ourdi un complot</td>
+<td>Réécriture établie ; intention et commande politique non prouvées ;
+non-lieu de 1992</td>
+<td>Non démontré</td>
+</tr>
+<tr class="odd">
+<td>La Sûreté n’avait aucune raison de le suivre</td>
+<td>Intérêt jugé légitime par le Comité R</td>
+<td>Contredit</td>
+</tr>
+<tr class="even">
+<td>Il n’a été que victime</td>
+<td>Faux documents transmis à la justice en 1995, selon le jugement de
+2009</td>
+<td>Contredit, sans qu’il ait été jugé</td>
+</tr>
+</tbody>
+</table></div>
+<p>La comparaison avec Dreyfus échoue sur un point simple. Dreyfus fut
+condamné sur des pièces fabriquées et son innocence fut reconnue. Ici,
+l’État n’a pas fabriqué de pièce, il a effacé son degré d’incertitude ;
+et le juge n’a pas déclaré les faits faux, il a dit qu’on n’avait pas le
+droit de les affirmer. La comparaison égare aussi parce qu’elle réclame
+un innocent parfait. On peut avoir subi une injustice de l’État sans
+être irréprochable. C’est même le cas ordinaire, et c’est pour lui que
+le droit existe.</p>
+<p>L’autre légende échoue pour une raison symétrique. Elle raisonne par
+accumulation : tant de soupçons ne peuvent pas être tous faux. Mais ces
+soupçons ne sont pas indépendants. Beaucoup remontent à la même note ou
+à des auteurs qui l’ont lue. Dix récits qui citent la même source
+comptent pour une source.</p>
+<h2 id="une-bibliothèque-partisane">20. Une bibliothèque partisane</h2>
+<p>L’affaire a été écrite surtout par ses combattants. Le lecteur qui
+ouvre un livre sur le sujet devrait savoir de quel côté il a été
+composé, et surtout à quelle date.</p>
+<p><strong>Les livres à charge</strong> paraissent entre 1981 et 1992.
+<em>Extreem-rechts en de Staat</em>, dirigé par Walter De Bock, est
+publié l’année même de la note par l’auteur de sa
+divulgation<sup class="src"><a href="#s-debock1981" title="De Bock, 1981" aria-label="Source 49, De Bock, 1981">49</a></sup>.
+Il ne pouvait pas savoir que le document avait été réécrit. Hugo Gijsels
+élargit le tableau au moment de la révélation de
+Gladio<sup class="src"><a href="#s-gijsels" title="Gijsels, 1990-1991" aria-label="Source 39, Gijsels, 1990-1991">39</a></sup>.
+<em>De Bonvoisin et Cie</em>, de Philippe Brewaeys et Jean-Frédéric
+Deliège, paraît en 1992, l’année du non-lieu de Raes et Smets et du
+renvoi du baron dans
+CIDEP<sup class="src"><a href="#s-brewaeys" title="Brewaeys et Deliège, 1992" aria-label="Source 50, Brewaeys et Deliège, 1992">50</a></sup>.
+Tous sont antérieurs à l’acquittement de Mons, au rapport du Comité R et
+aux arrêts civils. Les citer aujourd’hui sans cette précision revient à
+citer un état dépassé de la connaissance.</p>
+<p><strong>Les livres à décharge</strong> viennent ensuite. <em>L’État
+coupable</em>, de Mario Spandre, est l’ouvrage d’un avocat sur son
+client<sup class="src"><a href="#s-spandre" title="Spandre, 2004" aria-label="Source 51, Spandre, 2004">51</a></sup>.
+C’est aussi Me Spandre qui, selon <em>L’Avenir</em>, avait déposé en
+1995 les documents reconnus
+faux<sup class="src"><a href="#s-lavenir2008" title="L&#x27;Avenir, 12 févr. 2008" aria-label="Source 33, L&#x27;Avenir, 12 févr. 2008">33</a></sup> ;
+rien n’indique qu’il en connaissait la nature. La tribune d’Olivier de
+Trazegnies dans <em>L’Éventail</em>, en 2024, reprend l’essentiel de
+l’argumentaire et y ajoute des erreurs de date et de
+montant<sup class="src"><a href="#s-eventail" title="L&#x27;Éventail, 20 juin 2024" aria-label="Source 11, L&#x27;Éventail, 20 juin 2024">11</a></sup>.</p>
+<p><strong>Les compilations en ligne</strong> ont pris le relais.
+Certaines rendent service en reproduisant des articles introuvables, et
+ce livre en a utilisé plusieurs, en le signalant. D’autres mêlent sans
+distinction arrêts, rumeurs et témoignages anonymes.</p>
+<p><strong>Ce qui manque</strong> est un travail universitaire centré
+sur l’affaire elle-même, fondé sur les arrêts et les archives. Les
+études existantes portent sur l’extrême droite, le <em>stay-behind</em>
+ou l’histoire générale de la Sûreté, et ne croisent le baron qu’en
+passant.</p>
+<p>Une règle pratique se dégage. Avant d’utiliser un texte sur
+l’affaire, trois dates servent de filtre : <strong>2000</strong> (a-t-il
+pu connaître l’arrêt de Mons ?), <strong>2010</strong> (a-t-il pu lire
+le Comité R ?), <strong>2023</strong> (a-t-il pu connaître l’arrêt de
+Liège ?).</p>
+<h2 id="ce-quon-ne-sait-pas">21. Ce qu’on ne sait pas</h2>
+<p>Les questions ouvertes sont précises, et la plupart ont une réponse
+quelque part dans un carton.</p>
+<ol type="1">
+<li><strong>Combien de notes, et de quelles dates ?</strong> Archives de
+la Sûreté et du cabinet de la Justice, 1981.</li>
+<li><strong>Qui a réécrit, et sur instruction de qui ?</strong> Dossier
+d’enquête du Comité R, rapport du Comité supérieur de contrôle du 10
+juillet 1990, dossier répressif clos en 1992.</li>
+<li><strong>Qui a organisé la fuite ?</strong> Archives personnelles de
+Walter De Bock, auxquelles le Comité R n’a pas eu accès.</li>
+<li><strong>Qu’a dit Raes à huis clos ?</strong> Procès-verbaux de la
+commission Wijninckx, Sénat.</li>
+<li><strong>Pourquoi le dossier de la Sûreté est-il vide pour les années
+1970 ?</strong></li>
+<li><strong>La perquisition du 19 mai 1981 et la publication du même
+jour sont-elles liées ?</strong> Dossier PDG, dates de
+l’ordonnance.</li>
+<li><strong>Qui contrôlait PDG ?</strong> Actes de la société, dossier
+de faillite de 1984.</li>
+<li><strong>Que disent exactement les arrêts de 1992, 2000, 2020 et
+2023 ?</strong> Greffes des cours d’appel de Bruxelles, de Mons et de
+Liège.</li>
+<li><strong>Quelle suite a eu l’appel dans l’affaire des faux ?</strong>
+Cour d’appel de Bruxelles, après 2009.</li>
+<li><strong>La lettre d’excuses a-t-elle été envoyée ?</strong> Service
+public fédéral Justice, Sûreté de l’État.</li>
+</ol>
+<p>Un chercheur qui voudrait faire avancer le dossier devrait commencer
+par le point 8. Les arrêts existent, ils peuvent être demandés, et leur
+lecture réglerait la moitié des controverses recensées ici.</p>
+<h2 id="conclusion.-le-coût-dune-désinence">Conclusion. Le coût d’une
+désinence</h2>
+<p>Il serait commode de terminer sur une leçon d’équilibre : l’État a eu
+tort, le baron aussi, renvoyons-les dos à dos. Ce serait manquer
+l’essentiel. Un particulier qui se trompe, qui exagère ou même qui
+produit un faux affronte un tribunal. Un service secret qui se trompe
+n’affronte personne, sauf si quelqu’un l’a prévu. En 1981, personne ne
+l’avait prévu.</p>
+<p>La faute initiale était petite. Aucun agent n’a inventé de toutes
+pièces, autant qu’on le sache. Un doute a disparu entre deux versions
+d’un rapport. Le ministre a transmis, le sénateur a lu, le journaliste a
+publié, et chacun pouvait se croire de bonne foi. Pour rétablir ce
+doute, il a fallu une plainte, un non-lieu, un organe de contrôle qui
+n’existait pas encore, deux passages en cassation, trois cours d’appel
+et près de quarante-trois ans.</p>
+<p>L’État belge a fini par reconnaître qu’il avait affirmé sans savoir.
+Il n’a pas dit que c’était faux, parce qu’il ne le savait toujours pas.
+C’est peut-être la meilleure définition du dommage : quand une
+administration efface l’incertitude, elle ne prive pas seulement un
+homme de son honneur, elle prive tout le monde de la possibilité
+d’apprendre un jour la vérité.</p>
+<h1 id="annexes">Annexes</h1>
+<h2 id="a.-chronologie-générale">A. Chronologie générale</h2>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Événement</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>14 mars 1939</td>
+<td>Naissance de Benoît de Bonvoisin à Etterbeek</td>
+<td><sup class="src"><a href="#s-wikien" title="Wikipédia (en)" aria-label="Source 7, Wikipédia (en)">7</a></sup></td>
+</tr>
+<tr class="even">
+<td>1971</td>
+<td>Fondation de la société PDG</td>
+<td><sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup></td>
+</tr>
+<tr class="odd">
+<td>1974</td>
+<td>Création du Public Information Office</td>
+<td><sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup></td>
+</tr>
+<tr class="even">
+<td>1977</td>
+<td>Albert Raes prend la tête de la Sûreté de l’État</td>
+<td><sup class="src"><a href="#s-wikiraes" title="Wikipédia, « Albert Raes »" aria-label="Source 16, Wikipédia, « Albert Raes »">16</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Sept. 1977</td>
+<td>Premier numéro d’INFOREP</td>
+<td><sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup></td>
+</tr>
+<tr class="even">
+<td>Fin 1978 - début 1979</td>
+<td>Suppression du PIO</td>
+<td><sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Fin déc. 1980 - janv. 1981</td>
+<td>Naissance du circuit parallèle à la Sûreté</td>
+<td><sup class="src"><a href="#s-apache2010" title="Apache / Bende van Nijvel, 30 nov. 2010" aria-label="Source 3, Apache / Bende van Nijvel, 30 nov. 2010">3</a></sup></td>
+</tr>
+<tr class="even">
+<td>26 févr. et 5 mars 1981</td>
+<td>Notes de la Sûreté au ministre, selon <em>MO*</em></td>
+<td><sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup></td>
+</tr>
+<tr class="odd">
+<td>10 avril 1981</td>
+<td>Dénonciation fiscale visant PDG, ouverture d’une instruction</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>5 mai 1981</td>
+<td>Note de la Sûreté, selon la VRT</td>
+<td><sup class="src"><a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a></sup></td>
+</tr>
+<tr class="odd">
+<td>11 mai 1981</td>
+<td>Note du ministre à la commission Wijninckx (15 mai selon d’autres
+sources)</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="even">
+<td>19 mai 1981</td>
+<td>Publication dans <em>De Morgen</em> et perquisition chez le
+baron</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>1982</td>
+<td>Dissolution du CEPIC</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="even">
+<td>23 février 1983</td>
+<td>Plainte contre Raes et Smets</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>8 mars 1983</td>
+<td>Assignation de l’État, 100 millions de francs</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>8 novembre 1984</td>
+<td>Faillite de PDG</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>5 décembre 1989</td>
+<td>Renvoi en correctionnelle, dossier PDG</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>26 avril - 13 juin 1990</td>
+<td>Détention préventive, dossier CIDEP</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>1990</td>
+<td>Albert Raes quitte la Sûreté</td>
+<td><sup class="src"><a href="#s-wikiraes" title="Wikipédia, « Albert Raes »" aria-label="Source 16, Wikipédia, « Albert Raes »">16</a></sup></td>
+</tr>
+<tr class="even">
+<td>13 mars 1991</td>
+<td>Le tribunal suspend le procès PDG</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>18 juillet 1991</td>
+<td>Loi créant les Comités P et R</td>
+<td><sup class="src"><a href="#s-comiter-hist" title="Comité R, historique" aria-label="Source 15, Comité R, historique">15</a></sup></td>
+</tr>
+<tr class="even">
+<td>1er octobre 1991</td>
+<td>Rapport du Sénat sur Gladio</td>
+<td><sup class="src"><a href="#s-gladio" title="Sénat, rapport Gladio, 1991" aria-label="Source 9, Sénat, rapport Gladio, 1991">9</a></sup></td>
+</tr>
+<tr class="odd">
+<td>12 mars 1992</td>
+<td>Non-lieu pour Raes et Smets</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>18 novembre 1992</td>
+<td>Rejet du pourvoi, non-lieu définitif</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>13 avril 1994</td>
+<td>Décision de la Commission européenne des droits de l’homme</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>30 mai 1995</td>
+<td>Dépôt des faux documents « KGB »</td>
+<td><sup class="src"><a href="#s-lavenir2008" title="L&#x27;Avenir, 12 févr. 2008" aria-label="Source 33, L&#x27;Avenir, 12 févr. 2008">33</a></sup></td>
+</tr>
+<tr class="odd">
+<td>7 juin 1995</td>
+<td>Trois ans de prison en première instance, PDG et CIDEP</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>15 septembre 1995</td>
+<td>Le juge civil suspend l’action contre l’État</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Février 1996</td>
+<td>Condamnation pour recel, affaire Barat ; relaxe ultérieure en
+appel</td>
+<td><sup class="src"><a href="#s-wikifr" title="Wikipédia (fr)" aria-label="Source 18, Wikipédia (fr)">18</a>,
+<a href="#s-lavenir2023" title="L&#x27;Avenir, 20 avr. 2023" aria-label="Source 31, L&#x27;Avenir, 20 avr. 2023">31</a></sup></td>
+</tr>
+<tr class="even">
+<td>31 octobre 1996</td>
+<td>Cinq ans par défaut en appel</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>18 avril 1997</td>
+<td>Trois ans sur opposition, acquittement partiel</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>14 octobre 1997</td>
+<td>Rapport parlementaire sur les tueries du Brabant</td>
+<td><sup class="src"><a href="#s-ch573-8" title="Chambre 573/8, 1997" aria-label="Source 30, Chambre 573/8, 1997">30</a></sup></td>
+</tr>
+<tr class="odd">
+<td>12 novembre 1997</td>
+<td>Cassation, renvoi à Mons</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>30 novembre 1998</td>
+<td>Loi organique des services de renseignement</td>
+<td><sup class="src"><a href="#s-comiter-hist" title="Comité R, historique" aria-label="Source 15, Comité R, historique">15</a></sup></td>
+</tr>
+<tr class="odd">
+<td>12 mai 2000</td>
+<td>Mons : acquittement CIDEP, prescription PDG</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>7 novembre 2002</td>
+<td>Strasbourg raye les requêtes du rôle</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>2006</td>
+<td>Plainte au Comité R</td>
+<td><sup class="src"><a href="#s-comiter-senat" title="Sénat 5-545/1, 23 nov. 2010" aria-label="Source 20, Sénat 5-545/1, 23 nov. 2010">20</a></sup></td>
+</tr>
+<tr class="even">
+<td>2009</td>
+<td>Clôture de l’enquête du Comité R</td>
+<td><sup class="src"><a href="#s-comiter-senat" title="Sénat 5-545/1, 23 nov. 2010" aria-label="Source 20, Sénat 5-545/1, 23 nov. 2010">20</a></sup></td>
+</tr>
+<tr class="odd">
+<td>10 novembre 2009</td>
+<td>Jugement dans l’affaire des faux « KGB »</td>
+<td><sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup></td>
+</tr>
+<tr class="even">
+<td>18 février 2010</td>
+<td><em>MO*</em> publie des extraits du projet de rapport</td>
+<td><sup class="src"><a href="#s-mo2010" title="MO*, 18 févr. 2010" aria-label="Source 10, MO*, 18 févr. 2010">10</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Décembre 2011</td>
+<td>Demande de 6,25 millions d’euros</td>
+<td><sup class="src"><a href="#s-rtbf2011" title="RTBF, déc. 2011" aria-label="Source 40, RTBF, déc. 2011">40</a></sup></td>
+</tr>
+<tr class="even">
+<td>2012 ou janvier 2013</td>
+<td>100 000 euros en première instance</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-levif2013" title="Le Vif, 21 janv. 2013" aria-label="Source 41, Le Vif, 21 janv. 2013">41</a></sup></td>
+</tr>
+<tr class="odd">
+<td>16 juillet 2020</td>
+<td>Mons : 25 000 euros, excuses refusées</td>
+<td><sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a>,
+<a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="even">
+<td>23 octobre 2020</td>
+<td>Rejet de l’action contre l’Université de Gand</td>
+<td><sup class="src"><a href="#s-voorhoof" title="Voorhoof, SLAPP" aria-label="Source 44, Voorhoof, SLAPP">44</a></sup></td>
+</tr>
+<tr class="odd">
+<td>26 novembre 2021</td>
+<td>Cassation sur les excuses</td>
+<td><sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup></td>
+</tr>
+<tr class="even">
+<td>14 novembre 2023</td>
+<td>Liège : 15 000 euros et excuses</td>
+<td><sup class="src"><a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a>,
+<a href="#s-juristenkrant" title="De Juristenkrant, 2024" aria-label="Source 43, De Juristenkrant, 2024">43</a></sup></td>
+</tr>
+<tr class="odd">
+<td>28 mars 2024</td>
+<td>L’arrêt devient définitif</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="b.-tableau-des-procédures">B. Tableau des procédures</h2>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Procédure</th>
+<th>Durée</th>
+<th>Issue finale</th>
+<th>État</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Plainte contre Raes et Smets</td>
+<td>1983-1992</td>
+<td>Non-lieu</td>
+<td>Définitif</td>
+</tr>
+<tr class="even">
+<td>PDG</td>
+<td>1981-2000</td>
+<td>Prescription</td>
+<td>Définitif</td>
+</tr>
+<tr class="odd">
+<td>CIDEP</td>
+<td>1990-2000</td>
+<td>Acquittement</td>
+<td>Définitif</td>
+</tr>
+<tr class="even">
+<td>Recel, affaire Barat</td>
+<td>1995-après 1996</td>
+<td>Relaxe en appel, selon la presse</td>
+<td>Arrêt non consulté</td>
+</tr>
+<tr class="odd">
+<td>Boomse Metaalwerken</td>
+<td>1984</td>
+<td>Interdiction professionnelle, selon des sources secondaires</td>
+<td>Non vérifié</td>
+</tr>
+<tr class="even">
+<td>Requête 16392/90</td>
+<td>1990-1994</td>
+<td>Décision de la Commission</td>
+<td>Dispositif non relu</td>
+</tr>
+<tr class="odd">
+<td>Requêtes 39439/98 et 49528/99</td>
+<td>1997-2002</td>
+<td>Radiation du rôle</td>
+<td>Définitif</td>
+</tr>
+<tr class="even">
+<td>Faux « KGB » (Van de Weghe, Amory)</td>
+<td>1995-2009</td>
+<td>Condamnations en première instance</td>
+<td>Appel, issue inconnue</td>
+</tr>
+<tr class="odd">
+<td>Faux « KGB » (de Bonvoisin)</td>
+<td></td>
+<td>Cas disjoint</td>
+<td>Jamais jugé</td>
+</tr>
+<tr class="even">
+<td>Plainte au Comité R</td>
+<td>2006-2009</td>
+<td>Critique du circuit parallèle</td>
+<td>Clos</td>
+</tr>
+<tr class="odd">
+<td>Responsabilité de l’État</td>
+<td>1983 ou 2011-2024</td>
+<td>15 000 euros et excuses</td>
+<td>Définitif</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="c.-les-procédures-qui-sattendent">C. Les procédures qui
+s’attendent</h2>
+<p>La suspension croisée des dossiers est l’une des clés de la durée de
+l’affaire.</p>
+<ol type="1">
+<li>Le 13 mars 1991, le tribunal correctionnel suspend PDG pour attendre
+l’issue de la plainte contre la Sûreté.</li>
+<li>Cette plainte s’éteint définitivement le 18 novembre 1992.</li>
+<li>PDG reprend et est joint à CIDEP en mars 1995.</li>
+<li>Le 15 septembre 1995, le tribunal civil suspend l’action contre
+l’État pour attendre l’issue de PDG.</li>
+<li>PDG s’éteint par prescription le 12 mai 2000.</li>
+<li>La demande civile ne trouve son premier jugement au fond connu que
+douze ans plus tard.</li>
+</ol>
+<p><em>D’après<sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a>,
+<a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup>.</em></p>
+<h2 id="d.-erreurs-fréquentes-et-corrections">D. Erreurs fréquentes et
+corrections</h2>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Affirmation rencontrée</th>
+<th>Correction</th>
+<th>Fondement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mons a ordonné des excuses en 2020</td>
+<td>Mons les a refusées ; Liège les a ordonnées en 2023</td>
+<td><sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a>,
+<a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="even">
+<td>L’arrêt du 16 juillet 2020 est de Liège</td>
+<td>Il est de Mons (6e chambre)</td>
+<td><sup class="src"><a href="#s-derey" title="De Rey, TBBR 2023" aria-label="Source 2, De Rey, TBBR 2023">2</a></sup></td>
+</tr>
+<tr class="odd">
+<td>L’arrêt de Liège date du 23 novembre 2020</td>
+<td>Il date du 14 novembre 2023 ; <em>La Libre</em> indique le 23
+novembre, sans doute par erreur</td>
+<td><sup class="src"><a href="#s-vrt2024" title="VRT NWS, 29 mars 2024" aria-label="Source 17, VRT NWS, 29 mars 2024">17</a>,
+<a href="#s-juristenkrant" title="De Juristenkrant, 2024" aria-label="Source 43, De Juristenkrant, 2024">43</a></sup></td>
+</tr>
+<tr class="even">
+<td>L’affaire civile commence en 2011</td>
+<td>Une première assignation date du 8 mars 1983</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Il n’existe pas de décision de Strasbourg</td>
+<td>Il en existe deux, de 1994 et de 2002</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>Il a été « acquitté en cassation »</td>
+<td>La Cour de cassation a cassé en 1997 ; Mons a statué en 2000</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Il a été acquitté de tout en 2000</td>
+<td>Acquittement pour CIDEP, prescription pour PDG</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="even">
+<td>Les 100 000 euros viennent de l’arrêt de 2000</td>
+<td>Ils viennent du jugement civil de 2012 ou 2013</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a>,
+<a href="#s-levif2013" title="Le Vif, 21 janv. 2013" aria-label="Source 41, Le Vif, 21 janv. 2013">41</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Il a été condamné pour recel (affaire Barat)</td>
+<td>Condamnation de première instance, réformée en appel selon plusieurs
+sources</td>
+<td><sup class="src"><a href="#s-wikifr" title="Wikipédia (fr)" aria-label="Source 18, Wikipédia (fr)">18</a>,
+<a href="#s-lavenir2023" title="L&#x27;Avenir, 20 avr. 2023" aria-label="Source 31, L&#x27;Avenir, 20 avr. 2023">31</a></sup></td>
+</tr>
+<tr class="even">
+<td>La plainte contre Raes date du 4 mars ou du 18 mai 1983</td>
+<td>Du 23 février 1983 selon la Cour européenne</td>
+<td><sup class="src"><a href="#s-cedh2002" title="CEDH, 7 nov. 2002" aria-label="Source 5, CEDH, 7 nov. 2002">5</a></sup></td>
+</tr>
+<tr class="odd">
+<td>Le jugement sur les faux « KGB » est un arrêt d’appel</td>
+<td>C’est un jugement de la 54e chambre du tribunal correctionnel de
+Bruxelles</td>
+<td><sup class="src"><a href="#s-lesoir2009" title="Le Soir, 12 nov. 2009" aria-label="Source 4, Le Soir, 12 nov. 2009">4</a></sup></td>
+</tr>
+<tr class="even">
+<td>Il a reçu un euro symbolique</td>
+<td>15 000 euros, hors intérêts</td>
+<td><sup class="src"><a href="#s-lalibre2024" title="La Libre, 29 mars 2024" aria-label="Source 1, La Libre, 29 mars 2024">1</a></sup></td>
+</tr>
+<tr class="odd">
+<td>CEPIC signifie « Compagnie internationale d’éditions »</td>
+<td>Centre politique des indépendants et cadres chrétiens</td>
+<td><sup class="src"><a href="#s-crisp1350" title="CRISP, CH 1350" aria-label="Source 12, CRISP, CH 1350">12</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>Ces corrections visent aussi des documents de travail préparés avant
+cet ouvrage, dont l’un, rédigé avec la même assistance que ce livre,
+affirmait n’avoir trouvé aucune trace de l’affaire à Strasbourg. Il ne
+faut pas confondre ne pas trouver et ne pas exister.</p>
+<h2 id="e.-personnes">E. Personnes</h2>
+<ul>
+<li><strong>Benoît de Bonvoisin</strong> (1939). Conseiller de Paul
+Vanden Boeynants, trésorier du CEPIC.</li>
+<li><strong>Christian Amory.</strong> Ancien gendarme, condamné en
+première instance en 2009 dans l’affaire des faux « KGB ».</li>
+<li><strong>Jean-Marie Bougerol.</strong> Major, chef du PIO.</li>
+<li><strong>Robert Chevalier.</strong> Ancien agent de la Sûreté, auteur
+d’un livre critique sur la direction d’Albert Raes.</li>
+<li><strong>Walter De Bock.</strong> Journaliste à <em>De Morgen</em>,
+auteur de la publication du 19 mai 1981.</li>
+<li><strong>Jacques De Vlieghere.</strong> Collaborateur d’Albert Raes,
+désigné par la défense du baron comme l’auteur de la réécriture.</li>
+<li><strong>Jean-Marie Detournay.</strong> Administrateur de PDG.</li>
+<li><strong>Francis Dossogne.</strong> Dirigeant du Front de la
+Jeunesse.</li>
+<li><strong>Alexandre Galopin</strong> (1879-1944). Gouverneur de la
+Société générale, grand-père maternel du baron.</li>
+<li><strong>Jean-François Godbille.</strong> Magistrat, auteur du
+rapport de mars 1991 centré sur CIDEP.</li>
+<li><strong>Jean Gol.</strong> Ministre de la Justice à partir de
+décembre 1981.</li>
+<li><strong>Paul Latinus</strong> (mort en 1984). Fondateur du Westland
+New Post.</li>
+<li><strong>Émile Lecerf.</strong> Directeur du <em>Nouvel Europe
+Magazine</em>.</li>
+<li><strong>Philippe Moureaux.</strong> Ministre de la Justice en 1981 ;
+la note à la commission Wijninckx émane de lui.</li>
+<li><strong>Albert Raes</strong> (1932). Administrateur général de la
+Sûreté de 1977 à 1990.</li>
+<li><strong>Guy Rapaille.</strong> Président du Comité R lors de la
+publication du rapport 2009.</li>
+<li><strong>Christian Smets.</strong> Fonctionnaire de la Sûreté, chargé
+du contact avec le WNP.</li>
+<li><strong>Mario Spandre.</strong> Avocat du baron et auteur de
+<em>L’État coupable</em>.</li>
+<li><strong>Paul Vanden Boeynants</strong> (1919-2001). Premier
+ministre, ministre de la Défense, figure du CEPIC.</li>
+<li><strong>Eric Van de Weghe.</strong> Ancien informateur, condamné en
+première instance en 2009 dans l’affaire des faux « KGB ».</li>
+<li><strong>Jos Wijninckx.</strong> Sénateur socialiste, président de la
+commission sur les milices privées.</li>
+</ul>
+<h2 id="f.-sigles">F. Sigles</h2>
+<div class="tableau" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Sigle</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CEPIC</td>
+<td>Centre politique des indépendants et cadres chrétiens</td>
+</tr>
+<tr class="even">
+<td>CIDEP</td>
+<td>Société d’édition liée au <em>Nouvel Europe Magazine</em></td>
+</tr>
+<tr class="odd">
+<td>Comité R (Comité I)</td>
+<td>Comité permanent de contrôle des services de renseignement et de
+sécurité</td>
+</tr>
+<tr class="even">
+<td>CRISP</td>
+<td>Centre de recherche et d’information socio-politiques</td>
+</tr>
+<tr class="odd">
+<td>FJ</td>
+<td>Front de la Jeunesse</td>
+</tr>
+<tr class="even">
+<td>NEM</td>
+<td><em>Nouvel Europe Magazine</em></td>
+</tr>
+<tr class="odd">
+<td>PDG</td>
+<td>Promotion et Distributions Générales</td>
+</tr>
+<tr class="even">
+<td>PIO</td>
+<td>Public Information Office</td>
+</tr>
+<tr class="odd">
+<td>PSC</td>
+<td>Parti social-chrétien</td>
+</tr>
+<tr class="even">
+<td>SDRA</td>
+<td>Service de sécurité du renseignement militaire ; sa section VIII
+était la branche militaire du <em>stay-behind</em></td>
+</tr>
+<tr class="odd">
+<td>SGR, puis SGRS</td>
+<td>Service (général) du renseignement (et de la sécurité),
+renseignement militaire</td>
+</tr>
+<tr class="even">
+<td>STC/Mob</td>
+<td>Branche civile du <em>stay-behind</em>, rattachée à la Sûreté</td>
+</tr>
+<tr class="odd">
+<td>VMO</td>
+<td>Vlaamse Militanten Orde</td>
+</tr>
+<tr class="even">
+<td>VSSE</td>
+<td>Sûreté de l’État</td>
+</tr>
+<tr class="odd">
+<td>WNP</td>
+<td>Westland New Post</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="registre-des-sources">Registre des sources</h1>
+<p>Les numéros renvoient aux appels dans le texte. « Consultée » signifie que la page ou le document a été lu pour cet ouvrage, en entier ou pour les passages cités. « Extrait seulement » signale une lecture partielle. « Non relue » désigne une référence issue de la recherche préparatoire ou citée d’après une autre source.</p>
+<h2>Décisions de justice et documents officiels</h2><dl class='sources'>
+<dt id="s-cedh2002">5</dt><dd><a href="https://hudoc.echr.coe.int/app/conversion/docx/pdf?library=ECHR&amp;id=001-43866&amp;filename=CEDH.pdf">Cour européenne des droits de l’homme (1re section), décision De Bonvoisin c. Belgique, requêtes nos 39439/98 et 49528/99, 7 novembre 2002</a>. <span class="acces consultee">Consultée.</span> <span class="note">La source la plus précise sur les dates de procédure : elle récapitule tout le parcours pénal et civil de 1981 à 2000.</span></dd>
+<dt id="s-gladio">9</dt><dd><a href="https://www.bendevannijvel.com/forum/viewtopic.php?id=1734&amp;p=2">Sénat, enquête parlementaire sur l’existence en Belgique d’un réseau de renseignements clandestin international, rapport de MM. Erdman et Hasquin, doc. 1117/4, 1er octobre 1991, chapitre sur le PIO (transcription néerlandaise)</a>. <span class="acces consultee">Consultée.</span> <span class="note">Lu dans une transcription publiée par un forum, qui comporte des coquilles. À confronter à l’original imprimé.</span></dd>
+<dt id="s-comiter-hist">15</dt><dd><a href="https://www.comiteri.be/le-comite/historique/">Comité permanent R, « Historique »</a>. <span class="acces preparation">Non relue.</span> <span class="note">Pour les étapes législatives du contrôle du renseignement.</span></dd>
+<dt id="s-ch-ac888">19</dt><dd><a href="https://www.dekamer.be/doc/CCRA/html/51/ac888.html">Chambre des représentants, compte rendu analytique, 51e législature, no 888</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-comiter-senat">20</dt><dd><a href="https://www.comiteri.be/images/pdf/senaatdiscussies/Rapport_dactivites_2009.pdf">Sénat et Chambre, rapport de MM. Claes et Degroote sur le rapport d’activités 2009 du Comité permanent R, doc. Sénat 5-545/1 et Chambre 53-1240/001, 23 novembre 2010</a>. <span class="acces consultee">Consultée.</span> <span class="note">Contient l’exposé du président du Comité R sur la plainte de 2006 et l’enquête close en 2009.</span></dd>
+<dt id="s-comiter2009">21</dt><dd><a href="https://comiteri.be/images/pdf/Jaarverslagen/2009%20fr-nl.pdf">Comité permanent R, Rapport d’activités 2009, Anvers-Oxford, Intersentia, 2010</a>. <span class="acces extrait">Extrait seulement.</span> <span class="note">Document central. Le serveur était inaccessible lors de la rédaction : le contenu est cité d’après la presse et l’exposé fait au Sénat.</span></dd>
+<dt id="s-ch573-11">24</dt><dd><a href="https://pure.uvt.nl/ws/portalfiles/portal/746278/nadereanalyse.pdf">Chambre des représentants, commission d’enquête sur les tueries du Brabant, annexe « Analyse plus approfondie », doc. 573/11 - 95/96, 1997</a>. <span class="acces consultee">Consultée.</span> <span class="note">Lu pour les pages 1 à 56 environ. Examine la piste d’extrême droite, le rapport Godbille et l’arrêt bruxellois du 18 avril 1997.</span></dd>
+<dt id="s-ch573-9">25</dt><dd><a href="https://pure.uvt.nl/ws/files/746227/vierpijn.pdf">Chambre des représentants, commission d’enquête sur les tueries du Brabant, doc. 573/9 - 95/96, 1997</a>. <span class="acces extrait">Extrait seulement.</span> <span class="note">Lu pour les premières pages, qui exposent les questions posées aux enquêteurs.</span></dd>
+<dt id="s-ch573-8">30</dt><dd><a href="https://www.lachambre.be/FLWB/PDF/49/0573/49K0573008.pdf">Chambre des représentants, commission d’enquête sur les tueries du Brabant, rapport, doc. 573/8 - 95/96, 14 octobre 1997</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-comedh1994">32</dt><dd><a href="https://hudoc.echr.coe.int/fre?i=001-25602">Commission européenne des droits de l’homme (2e chambre), décision De Bonvoisin c. Belgique, requête no 16392/90, 13 avril 1994</a>. <span class="acces preparation">Non relue.</span> <span class="note">Dispositif complet non relu. La décision de 2002 confirme sa date et son existence.</span></dd>
+<dt id="s-ch573-10">35</dt><dd><a href="https://pure.uvt.nl/ws/files/746261/analyse.pdf">Chambre des représentants, commission d’enquête sur les tueries du Brabant, doc. 573/10 - 95/96, 1997</a>. <span class="acces extrait">Extrait seulement.</span> <span class="note">Reproduit la note de la Sûreté affirmant n’avoir relevé aucune connexion entre les tueurs et des groupements d’extrême droite.</span></dd>
+<dt id="s-senat-7917">42</dt><dd><a href="https://www.senate.be/www/?MIval=Vragen/SVPrint&amp;LEG=5&amp;NR=7917&amp;LANG=fr">Sénat, question écrite no 5-7917 (indemnité de 100 000 euros)</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-ch-ic555">46</dt><dd><a href="https://www.dekamer.be/doc/CCRI/pdf/52/ic555.pdf">Chambre des représentants, commission, compte rendu intégral CRIV 52 COM 555, interpellation no 312 de Bart Laeremans, 12 mai 2009</a>. <span class="acces consultee">Consultée.</span></dd>
+</dl>
+<h2>Doctrine juridique</h2><dl class='sources'>
+<dt id="s-derey">2</dt><dd><a href="https://pure.uva.nl/ws/files/146548904/S._De_Rey_OA_Excuses_wegens_onrechtmatige_daad_noot_Cass._26_november_2021_TBBR_2023_p._426_e.v..pdf">S. De Rey, « Excuses wegens onrechtmatige daad: een nieuwe vorm van herstel in natura », note sous Cass. (1re ch.), 26 novembre 2021, C.20.0578.F, TBBR/RGDC 2023, no 9, p. 426-434</a>. <span class="acces consultee">Consultée.</span> <span class="note">Établit que Mons avait refusé les excuses et que la Cour de cassation a cassé sur ce point.</span></dd>
+<dt id="s-juristenkrant">43</dt><dd><a href="https://www.jurisquare.be/nl/journal/djk/2024-486/belgische-staat-moet-zich-excuseren-bij-baron-de-bonvoisin/index.html">J. De Wit, « Belgische staat moet zich excuseren bij baron de Bonvoisin », De Juristenkrant 2024, no 486, p. 3-4</a>. <span class="acces extrait">Extrait seulement.</span> <span class="note">Notice bibliographique : confirme Mons, 16 juillet 2020, et Liège, 14 novembre 2023.</span></dd>
+<dt id="s-voorhoof">44</dt><dd><a href="https://www.slapp.be/slappadd/BoekBijdrage_Voorhoof_NOLF.pdf">D. Voorhoof, contribution sur les procédures-bâillons (slapp.be) et « Rechtbank vrijwaart academische vrijheid », De Juristenkrant 2020, no 417, p. 13</a>. <span class="acces preparation">Non relue.</span></dd>
+</dl>
+<h2>Travaux universitaires et de recherche</h2><dl class='sources'>
+<dt id="s-crisp1350">12</dt><dd><a href="https://shs.cairn.info/article/CRIS_1350_0001/pdf?lang=fr">« L’extrême droite francophone face aux élections », Courrier hebdomadaire du CRISP, no 1350</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-schrijvers">13</dt><dd><a href="https://www.bendevannijvel.com/forum/viewtopic.php?id=537&amp;p=2">K. Schrijvers, travaux sur les réseaux d’élites en Belgique, cités sur le forum Bende van Nijvel</a>. <span class="acces preparation">Non relue.</span> <span class="note">Citation de seconde main : l’original doit être consulté.</span></dd>
+<dt id="s-crisp1999">45</dt><dd><a href="https://shs.cairn.info/revue-courrier-hebdomadaire-du-crisp-1999-35-page-1">« Les services de renseignement et de sécurité », Courrier hebdomadaire du CRISP, 1999/35</a>. <span class="acces preparation">Non relue.</span></dd>
+</dl>
+<h2>Presse</h2><dl class='sources'>
+<dt id="s-lalibre2024">1</dt><dd><a href="https://www.lalibre.be/belgique/judiciaire/2024/03/29/le-baron-benoit-de-bonvoisin-restaure-son-honneur-apres-43-ans-de-combat-DBRLP4V4JVFMHFUPDSKZVULYEY/">J. Laruelle, « Le baron Benoît de Bonvoisin restaure son honneur après 43 ans de combat », La Libre Belgique, 29 mars 2024</a>. <span class="acces consultee">Consultée.</span> <span class="note">Le récit de presse le plus complet du parcours civil.</span></dd>
+<dt id="s-apache2010">3</dt><dd><a href="https://bendevannijvel.com/2010/11/30/hoe-de-staatsveiligheid-baron-de-bonvoisin-heeft-gepakt/">« Hoe de Staatsveiligheid baron de Bonvoisin heeft gepakt », 30 novembre 2010 (source d’origine indiquée : Apache)</a>. <span class="acces consultee">Consultée.</span> <span class="note">Le résumé le plus détaillé du rapport d’activités 2009. Le ton est favorable au baron, mais l’article rapporte aussi les nuances du Comité.</span></dd>
+<dt id="s-lesoir2009">4</dt><dd><a href="https://tueriesdubrabant.1fr1.net/t240p25-de-bonvoisin-benoit-baron">J.-P. Borloo, « Toutes les rumeurs sont basées sur des faux », Le Soir, 12 novembre 2009 (reproduit sur un forum, avec d’autres dépêches de 2007 à 2010)</a>. <span class="acces consultee">Consultée.</span> <span class="note">Lu dans une reproduction de forum, non confrontée à l’édition originale.</span></dd>
+<dt id="s-detijd1996">8</dt><dd><a href="https://bendevannijvel.com/1996/05/18/de-onopgehelderde-dossiers-van-de-bonvoisin/">« De onopgehelderde dossiers van De Bonvoisin », entretien, De (Financieel-Economische) Tijd, 18 mai 1996 (reproduction)</a>. <span class="acces consultee">Consultée.</span></dd>
+<dt id="s-mo2010">10</dt><dd><a href="https://www.mo.be/nieuws/exclusief-het-comite-i-rapport-over-de-zaak-de-bonvoisin">K. Clerix, « Exclusief: het Comité I-rapport over de zaak-De Bonvoisin », MO*, 18 février 2010</a>. <span class="acces preparation">Non relue.</span> <span class="note">Première publication d’extraits du rapport de contrôle, alors à l’état de projet.</span></dd>
+<dt id="s-vrt2024">17</dt><dd><a href="https://www.vrt.be/vrtnws/nl/2024/03/29/baron-de-bonvoisin-na-43-jaar-excuses-van-de-belgische-staat/">« "Zwarte baron" eindelijk witgewassen », VRT NWS, 29 mars 2024</a>. <span class="acces extrait">Extrait seulement.</span> <span class="note">Donne la note de la Sûreté du 5 mai, la note ministérielle du 11 mai et l’arrêt du 14 novembre 2023.</span></dd>
+<dt id="s-haquin">23</dt><dd>R. Haquin, Des taupes dans l’extrême droite. La Sûreté de l’État et le WNP, EPO, 1984. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-bouffioux">27</dt><dd><a href="https://www.michelbouffioux.be/1991/02/les-savants-melanges-du-baron/">M. Bouffioux, « Les savants mélanges du baron » (février 1991), « Gladio : 445 hommes de l’ombre » (avril 1991), « Public Information Office » (juin 1991), articles republiés sur son blog</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-libe1996">28</dt><dd>« La chute d’un trublion de la politique belge », Libération, 4 novembre 1996. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-dh2002">29</dt><dd><a href="https://dhnet.be/archive/le-retour-du-baron-de-bonvoisin-51b85be9e4b0de6db9a3d58c">« Le retour du baron de Bonvoisin » et « Bonvoisin a piégé le parquet », La Dernière Heure, 2002</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-lavenir2023">31</dt><dd><a href="https://www.lavenir.net/actu/belgique/2023/04/20/la-baronne-myriam-ullens-tuee-par-son-beau-fils-ces-autres-nobles-belges-par-ailleurs-criminels-FEVGSJLOLFA5DF7A4MCIBSFRGY/">« […] ces autres nobles belges, par ailleurs criminels », L’Avenir et La DH, 20 avril 2023</a>. <span class="acces extrait">Extrait seulement.</span> <span class="note">Mentionne à la fois la condamnation de 1996 pour recel et la relaxe ultérieure en appel.</span></dd>
+<dt id="s-lavenir2008">33</dt><dd><a href="https://www.lavenir.net/actu/belgique/2008/02/12/le-baron-de-bonvoisin-et-les-faux-du-kgb-SQCJ3P3XPJGAXCPAFHIGZETYFQ/">« Le baron De Bonvoisin et les faux du KGB », L’Avenir, 12 février 2008</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-bx1">36</dt><dd><a href="https://bx1.be/categories/news/lenquete-sur-les-tueries-du-brabant-va-etre-rouverte/">BX1, articles sur la clôture de l’enquête (28 juin 2024) puis sa réouverture sur la piste française</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-brabant2026">37</dt><dd><a href="https://www.lequotidien.lu/police-justice/tueurs-du-brabant-la-piste-francaise-tourne-court/1416322">« Tueurs du Brabant : la piste française tourne court », Le Quotidien (Luxembourg), août 2026, d’après Le Soir</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-dailyscience">38</dt><dd><a href="https://dailyscience.be/13/09/2016/laffaire-gladio-quelle-affaire-gladio/">« L’affaire Gladio. Quelle affaire Gladio ? », entretien avec Hervé Hasquin, Daily Science, 13 septembre 2016</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-rtbf2011">40</dt><dd><a href="https://www.rtbf.be/article/le-baron-de-bonvoisin-attaque-l-etat-et-reclame-plus-de-6-millions-7293123">« Le baron de Bonvoisin attaque l’État et réclame plus de 6 millions », RTBF, décembre 2011</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-levif2013">41</dt><dd><a href="https://www.levif.be/belgique/letat-condamne-a-verser-100-000-euros-au-baron-de-bonvoisin/">« L’État condamné à verser 100 000 euros au baron de Bonvoisin », Le Vif, 21 janvier 2013</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-knack">48</dt><dd><a href="https://www.knack.be/nieuws/magazine/de-bedkruik-van-baron-de-bonvoisin/article-normal-1079853.html">« De bedkruik van baron de Bonvoisin », Knack</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+</dl>
+<h2>Parties prenantes et auteurs engagés</h2><dl class='sources'>
+<dt id="s-eventail">11</dt><dd><a href="https://www.eventail.be/societe/toutes-categories/baron-benoit-de-bonvoisin-une-affaire-dreyfus-en-belgique">O. de Trazegnies, « Baron Benoît de Bonvoisin : une affaire Dreyfus en Belgique », L’Éventail, 20 juin 2024</a>. <span class="acces consultee">Consultée.</span> <span class="note">Tribune de défense. Utile pour connaître la thèse, à vérifier sur chaque fait.</span></dd>
+<dt id="s-teacher">14</dt><dd><a href="https://avalonlibrary.net/ebooks/David%20Teacher%20-%20Rogue%20Agents%20-%20The%20Cercle%20and%20the%206I%20in%20the%20Private%20Cold%20War%201951-1991.pdf">D. Teacher, Rogue Agents. The Cercle and the 6I in the Private Cold War, 1951-1991</a>. <span class="acces preparation">Non relue.</span></dd>
+<dt id="s-sitebdb">22</dt><dd><a href="http://benoitdebonvoisin.com/">Site de défense du baron, « Le complot politico-judiciaire contre Benoît de Bonvoisin », et le document PDF « L’affaire Dreyfus belge »</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-gijsels">39</dt><dd>H. Gijsels, De Bende et Co (1990) et Netwerk Gladio (Kritak, 1991). <span class="acces preparation">Non relue.</span> <span class="note">Non lus : cités d’après des sources secondaires.</span></dd>
+<dt id="s-chevalier">47</dt><dd>R. Chevalier, De weg naar de wanorde (témoignage d’un ancien agent de la Sûreté). <span class="acces preparation">Non relue.</span> <span class="note">Non lu : cité d’après De Tijd (1996).</span></dd>
+<dt id="s-debock1981">49</dt><dd>W. De Bock et al., Extreem-rechts en de Staat, EPO, 1981. <span class="acces preparation">Non relue.</span> <span class="note">Ouvrage de l’auteur de la publication du 19 mai 1981. Non lu.</span></dd>
+<dt id="s-brewaeys">50</dt><dd>P. Brewaeys et J.-F. Deliège, De Bonvoisin et Cie. De Liège à Bruxelles, les prédateurs et l’État, EPO, 1992. <span class="acces preparation">Non relue.</span> <span class="note">Enquête à charge, antérieure à l’arrêt de Mons. Non lue.</span></dd>
+<dt id="s-spandre">51</dt><dd><a href="https://bibliotheques.wallonie.be/index.php?lvl=notice_display&amp;id=37164">M. Spandre, L’État coupable, Jourdan-Le Clercq, 2004 (version néerlandaise : Schurkenstaat België)</a>. <span class="acces preparation">Non relue.</span> <span class="note">Ouvrage de l’avocat du baron. Non lu : cité pour son existence et sa thèse.</span></dd>
+</dl>
+<h2>Encyclopédies collaboratives</h2><dl class='sources'>
+<dt id="s-wikide">6</dt><dd><a href="https://de.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin">« Benoît de Bonvoisin », Wikipédia en allemand (et traduction)</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-wikien">7</dt><dd><a href="https://en.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin">« Benoît de Bonvoisin » et « Westland New Post », Wikipédia en anglais</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-wikiraes">16</dt><dd><a href="https://en.wikipedia.org/wiki/Albert_Raes">« Albert Raes », Wikipédia (anglais et français)</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-wikifr">18</dt><dd><a href="https://fr.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin">« Benoît de Bonvoisin », Wikipédia en français</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+<dt id="s-wikinl">34</dt><dd><a href="https://nl.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin">« Benoît de Bonvoisin », Wikipédia en néerlandais</a>. <span class="acces extrait">Extrait seulement.</span></dd>
+</dl>
+<h2>Forums</h2><dl class='sources'>
+<dt id="s-forumbvn">26</dt><dd><a href="https://www.bendevannijvel.com/forum/viewtopic.php?id=537">Forum bendevannijvel.com, fils « Benoît de Bonvoisin » et « Westland New Post »</a>. <span class="acces preparation">Non relue.</span></dd>
+</dl>
+</main>
+</div>
+<footer class="colophon">
+  <p>État de la documentation au 27 décembre 2026. Texte rédigé avec l’assistance de Claude, un modèle d’intelligence artificielle d’Anthropic, à partir de sources publiques recensées dans le registre. Il n’a pas fait l’objet d’une relecture juridique.</p>
+  <p>Toute personne citée peut demander une rectification ou signaler une erreur, pièce à l’appui, par le dépôt GitHub de l’ouvrage.</p>
+</footer>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector(".sommaire details").open=false;addEventListener("beforeprint",()=>{document.querySelector(".sommaire details").open=true})</script>
+</body>
+</html>
