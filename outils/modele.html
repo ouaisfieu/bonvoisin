@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITRE}} - {{SOUS_TITRE}}</title>
+<meta name="description" content="Enquête critique et sourcée sur l'affaire de Bonvoisin, de la note de la Sûreté de l'État de mai 1981 aux excuses ordonnées par la cour d'appel de Liège.">
+<meta name="color-scheme" content="light dark">
+<style>
+@font-face{font-family:"Crimson Text";src:url(polices/crimson-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Crimson Text";src:url(polices/crimson-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Crimson Text";src:url(polices/crimson-semibold.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{--papier:#eef2f1;--feuille:#fbfcfc;--encre:#18242b;--gris:#52626a;--trait:#c3cecd;--stylo:#1f45b5;
+  --texte:"Crimson Text",Georgia,"Times New Roman",serif;--outil:"Fira Sans","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--papier:#16212a;--feuille:#1c2933;--encre:#e3eaea;--gris:#a3b3b8;--trait:#3b4d58;--stylo:#9db6ff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--encre);font:400 1.22rem/1.55 var(--texte)}
+a{color:var(--stylo);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:focus-visible,summary:focus-visible,.tableau:focus-visible{outline:2px solid var(--stylo);outline-offset:3px}
+
+.ouverture{padding:clamp(2.5rem,8vw,6.5rem) clamp(1.1rem,5vw,4.5rem) clamp(2rem,5vw,4rem);max-width:78rem}
+.ouverture h1{font-weight:400;font-size:clamp(2.7rem,8vw,6.2rem);line-height:.98;letter-spacing:-.022em;margin:0;max-width:11ch;text-wrap:balance}
+.ouverture .sous{font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.3;margin:1.4rem 0 0;max-width:32ch}
+.minute{margin:clamp(2.5rem,6vw,4.5rem) 0 0;padding:1.7rem clamp(1.1rem,3vw,2.2rem) 1.4rem;background:var(--feuille);border:1px solid var(--trait);max-width:46rem}
+.minute p{margin:0;font-size:clamp(1.45rem,3.6vw,2.25rem);line-height:1.75}
+.minute .mot{position:relative;white-space:nowrap}
+.minute s{text-decoration:line-through;text-decoration-color:var(--stylo);text-decoration-thickness:2px}
+.minute ins{position:absolute;left:.1em;top:-1.08em;color:var(--stylo);font-style:italic;text-decoration:none;transform:rotate(-3deg);line-height:1}
+.minute figcaption{font:400 .86rem/1.5 var(--outil);color:var(--gris);margin-top:1rem;max-width:62ch}
+.formats{font:400 .98rem/1.5 var(--outil);margin:1.8rem 0 0}
+.formats a{margin-right:1.4rem;white-space:nowrap}
+
+.livre{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);background:var(--feuille);border-top:1px solid var(--trait)}
+.sommaire{border-right:1px solid var(--trait);font:400 .87rem/1.4 var(--outil)}
+.sommaire details{position:sticky;top:0;max-height:100vh;overflow:auto;padding:2rem 1.3rem 2rem clamp(1.1rem,3vw,2.2rem)}
+.sommaire summary{font-weight:600;cursor:pointer;margin-bottom:.8rem}
+.sommaire ol{list-style:none;margin:0;padding:0}
+.sommaire>details>ol>li{margin-bottom:.95rem}
+.sommaire>details>ol>li>a{font-weight:600}
+.sommaire li li{margin:.32rem 0 .32rem .8rem}
+.sommaire a{color:var(--encre);text-decoration:none}
+.sommaire a:hover{color:var(--stylo);text-decoration:underline}
+
+main{padding:clamp(1.8rem,5vw,4rem) clamp(1.1rem,5vw,4.5rem) 5rem;min-width:0}
+main>*{max-width:40rem}
+main>.tableau{max-width:54rem}
+main h1,main h2,main h3{line-height:1.15;text-wrap:balance}
+main h1{font-weight:400;font-size:clamp(2.1rem,4.6vw,3.1rem);letter-spacing:-.015em;margin:5.5rem 0 1.6rem;padding-top:1.3rem;border-top:3px solid var(--encre)}
+main h1:first-child{margin-top:0}
+main h2{font-weight:600;font-size:1.72rem;margin:3.4rem 0 1rem}
+main h3{font-weight:600;font-size:1.28rem;margin:2.2rem 0 .6rem}
+main p,main ul,main ol{margin:0 0 1.05rem}
+main ul,main ol{padding-left:1.35rem}
+main li{margin-bottom:.5rem}
+main strong{font-weight:600}
+blockquote{margin:1.8rem 0;padding:0 0 0 1.3rem;border-left:3px solid var(--stylo);font-size:1.32rem;line-height:1.42}
+sup.src{font:400 .64em/0 var(--outil);margin-left:.12em;white-space:nowrap}
+sup.src a{text-decoration:none;padding:.35em .1em}
+sup.src a:hover{text-decoration:underline}
+.tableau{overflow-x:auto;margin:1.5rem 0 1.9rem}
+table{border-collapse:collapse;width:100%;font:400 .92rem/1.42 var(--outil)}
+th,td{text-align:left;vertical-align:top;padding:.55rem 1rem .55rem 0;border-bottom:1px solid var(--trait)}
+th{font-weight:600;border-bottom:2px solid var(--encre)}
+td:first-child{min-width:7.5rem}
+td>sup.src:only-child{font-size:.95em;line-height:inherit;vertical-align:baseline;margin:0}
+.sources{display:grid;grid-template-columns:2.3rem minmax(0,1fr);font:400 .93rem/1.48 var(--outil);margin:0 0 1rem}
+.sources dt{color:var(--gris);font-variant-numeric:tabular-nums}
+.sources dd{margin:0 0 .85rem;overflow-wrap:anywhere}
+.sources dt:target,.sources dt:target+dd{background:color-mix(in srgb,var(--stylo) 13%,transparent)}
+.acces{font-weight:600}
+.note{color:var(--gris)}
+.colophon{padding:2.2rem clamp(1.1rem,5vw,4.5rem) 3rem;font:400 .9rem/1.55 var(--outil);color:var(--gris);border-top:1px solid var(--trait)}
+.colophon p{max-width:68ch;margin:0 0 .7rem}
+
+@media (max-width:900px){
+  body{font-size:1.16rem}
+  .livre{display:block}
+  .sommaire{border-right:0;border-bottom:1px solid var(--trait)}
+  .sommaire details{position:static;max-height:none;padding:1rem 1.1rem}
+  .sommaire summary{margin:0}
+  .sommaire details[open] summary{margin-bottom:.9rem}
+  .sommaire li a{display:block;padding:.2rem 0}
+  table{min-width:33rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:A5;margin:17mm 15mm 18mm;@bottom-center{content:counter(page);font:9pt Georgia,serif}}
+@page:first{@bottom-center{content:""}}
+@media print{
+  :root{--papier:#fff;--feuille:#fff;--encre:#111b20;--gris:#4b585e;--trait:#b9c3c2;--stylo:#1f45b5}
+  body{font-size:11pt;line-height:1.42}
+  .ouverture{padding:18mm 0 0;break-after:page}
+  .ouverture h1{font-size:36pt}.ouverture .sous{font-size:15pt}
+  .minute{margin-top:22mm}.minute p{font-size:17pt}.formats{display:none}
+  .livre{display:block;border:0}
+  .sommaire{border:0;break-after:page;font-size:9.5pt}
+  .sommaire details{position:static;max-height:none;overflow:visible;padding:0}
+  main{padding:0}main>*{max-width:none}
+  main h1{break-before:page;margin-top:0;font-size:23pt}
+  main h1:first-child{break-before:auto}
+  main h2{font-size:15pt;margin-top:9mm}main h3{font-size:12pt}
+  main h2,main h3{break-after:avoid}
+  main p,main li{orphans:2;widows:2}
+  main p a,.sources a{color:inherit;text-decoration:none}
+  .tableau{overflow:visible}table{font-size:8.3pt;min-width:0}td:first-child{min-width:0}
+  tr{break-inside:avoid}thead{display:table-header-group}
+  .sources{font-size:8.5pt}blockquote{font-size:12.5pt;break-inside:avoid}
+  .colophon{padding:8mm 0 0;font-size:8.5pt}
+}
+</style>
+</head>
+<body>
+<header class="ouverture">
+  <h1>{{TITRE}}</h1>
+  <p class="sous">{{SOUS_TITRE}}</p>
+  <figure class="minute">
+    <p>Le baron <span class="mot"><s>paierait</s><ins>paie</ins></span> le loyer.</p>
+    <figcaption>Illustration. Une note de février 1981 employait le conditionnel, selon le magazine MO*. Le Comité permanent R a constaté que des rapports de la Sûreté avaient été réécrits à l’indicatif, sans trouver trace d’une vérification.</figcaption>
+  </figure>
+  <p class="formats"><a href="telechargements/{{NOM}}.pdf">Lire en PDF</a><a href="telechargements/{{NOM}}.epub">Lire en EPUB</a></p>
+</header>
+<div class="livre">
+<nav class="sommaire" aria-label="Sommaire"><details open><summary>Sommaire</summary>{{SOMMAIRE}}</details></nav>
+<main>
+{{CORPS}}
+</main>
+</div>
+<footer class="colophon">
+  <p>État de la documentation au 27 décembre 2026. Texte rédigé avec l’assistance de Claude, un modèle d’intelligence artificielle d’Anthropic, à partir de sources publiques recensées dans le registre. Il n’a pas fait l’objet d’une relecture juridique.</p>
+  <p>Toute personne citée peut demander une rectification ou signaler une erreur, pièce à l’appui, par le dépôt GitHub de l’ouvrage.</p>
+</footer>
+<script>if(matchMedia("(max-width:900px)").matches)document.querySelector(".sommaire details").open=false;addEventListener("beforeprint",()=>{document.querySelector(".sommaire details").open=true})</script>
+</body>
+</html>

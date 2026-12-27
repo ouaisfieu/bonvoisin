@@ -1,0 +1,380 @@
+# Registre des sources.
+# nature : officiel | juridique | academique | presse | partie | encyclopedie | forum
+# acces  : consultee   = page ou document lu pour cet ouvrage (en entier ou pour les passages cités)
+#          extrait     = seul un extrait a pu être lu (résultat de recherche, page partielle)
+#          preparation = relevée lors de la recherche préparatoire, non relue ensuite
+
+- key: cedh2002
+  court: "CEDH, 7 nov. 2002"
+  titre: "Cour européenne des droits de l'homme (1re section), décision De Bonvoisin c. Belgique, requêtes nos 39439/98 et 49528/99, 7 novembre 2002"
+  url: "https://hudoc.echr.coe.int/app/conversion/docx/pdf?library=ECHR&id=001-43866&filename=CEDH.pdf"
+  nature: officiel
+  acces: consultee
+  note: "La source la plus précise sur les dates de procédure : elle récapitule tout le parcours pénal et civil de 1981 à 2000."
+
+- key: comedh1994
+  court: "Commission EDH, 13 avr. 1994"
+  titre: "Commission européenne des droits de l'homme (2e chambre), décision De Bonvoisin c. Belgique, requête no 16392/90, 13 avril 1994"
+  url: "https://hudoc.echr.coe.int/fre?i=001-25602"
+  nature: officiel
+  acces: preparation
+  note: "Dispositif complet non relu. La décision de 2002 confirme sa date et son existence."
+
+- key: comiter-senat
+  court: "Sénat 5-545/1, 23 nov. 2010"
+  titre: "Sénat et Chambre, rapport de MM. Claes et Degroote sur le rapport d'activités 2009 du Comité permanent R, doc. Sénat 5-545/1 et Chambre 53-1240/001, 23 novembre 2010"
+  url: "https://www.comiteri.be/images/pdf/senaatdiscussies/Rapport_dactivites_2009.pdf"
+  nature: officiel
+  acces: consultee
+  note: "Contient l'exposé du président du Comité R sur la plainte de 2006 et l'enquête close en 2009."
+
+- key: comiter2009
+  court: "Comité R, rapport 2009"
+  titre: "Comité permanent R, Rapport d'activités 2009, Anvers-Oxford, Intersentia, 2010"
+  url: "https://comiteri.be/images/pdf/Jaarverslagen/2009%20fr-nl.pdf"
+  nature: officiel
+  acces: extrait
+  note: "Document central. Le serveur était inaccessible lors de la rédaction : le contenu est cité d'après la presse et l'exposé fait au Sénat."
+
+- key: comiter-hist
+  court: "Comité R, historique"
+  titre: "Comité permanent R, « Historique »"
+  url: "https://www.comiteri.be/le-comite/historique/"
+  nature: officiel
+  acces: preparation
+  note: "Pour les étapes législatives du contrôle du renseignement."
+
+- key: ch573-11
+  court: "Chambre 573/11, 1997"
+  titre: "Chambre des représentants, commission d'enquête sur les tueries du Brabant, annexe « Analyse plus approfondie », doc. 573/11 - 95/96, 1997"
+  url: "https://pure.uvt.nl/ws/portalfiles/portal/746278/nadereanalyse.pdf"
+  nature: officiel
+  acces: consultee
+  note: "Lu pour les pages 1 à 56 environ. Examine la piste d'extrême droite, le rapport Godbille et l'arrêt bruxellois du 18 avril 1997."
+
+- key: ch573-10
+  court: "Chambre 573/10, 1997"
+  titre: "Chambre des représentants, commission d'enquête sur les tueries du Brabant, doc. 573/10 - 95/96, 1997"
+  url: "https://pure.uvt.nl/ws/files/746261/analyse.pdf"
+  nature: officiel
+  acces: extrait
+  note: "Reproduit la note de la Sûreté affirmant n'avoir relevé aucune connexion entre les tueurs et des groupements d'extrême droite."
+
+- key: ch573-9
+  court: "Chambre 573/9, 1997"
+  titre: "Chambre des représentants, commission d'enquête sur les tueries du Brabant, doc. 573/9 - 95/96, 1997"
+  url: "https://pure.uvt.nl/ws/files/746227/vierpijn.pdf"
+  nature: officiel
+  acces: extrait
+  note: "Lu pour les premières pages, qui exposent les questions posées aux enquêteurs."
+
+- key: ch573-8
+  court: "Chambre 573/8, 1997"
+  titre: "Chambre des représentants, commission d'enquête sur les tueries du Brabant, rapport, doc. 573/8 - 95/96, 14 octobre 1997"
+  url: "https://www.lachambre.be/FLWB/PDF/49/0573/49K0573008.pdf"
+  nature: officiel
+  acces: extrait
+
+- key: ch-ic555
+  court: "Chambre, 12 mai 2009"
+  titre: "Chambre des représentants, commission, compte rendu intégral CRIV 52 COM 555, interpellation no 312 de Bart Laeremans, 12 mai 2009"
+  url: "https://www.dekamer.be/doc/CCRI/pdf/52/ic555.pdf"
+  nature: officiel
+  acces: consultee
+
+- key: ch-ac888
+  court: "Chambre, CRABV 51 COM 888"
+  titre: "Chambre des représentants, compte rendu analytique, 51e législature, no 888"
+  url: "https://www.dekamer.be/doc/CCRA/html/51/ac888.html"
+  nature: officiel
+  acces: preparation
+
+- key: senat-7917
+  court: "Sénat, question 5-7917"
+  titre: "Sénat, question écrite no 5-7917 (indemnité de 100 000 euros)"
+  url: "https://www.senate.be/www/?MIval=Vragen/SVPrint&LEG=5&NR=7917&LANG=fr"
+  nature: officiel
+  acces: preparation
+
+- key: gladio
+  court: "Sénat, rapport Gladio, 1991"
+  titre: "Sénat, enquête parlementaire sur l'existence en Belgique d'un réseau de renseignements clandestin international, rapport de MM. Erdman et Hasquin, doc. 1117/4, 1er octobre 1991, chapitre sur le PIO (transcription néerlandaise)"
+  url: "https://www.bendevannijvel.com/forum/viewtopic.php?id=1734&p=2"
+  nature: officiel
+  acces: consultee
+  note: "Lu dans une transcription publiée par un forum, qui comporte des coquilles. À confronter à l'original imprimé."
+
+- key: derey
+  court: "De Rey, TBBR 2023"
+  titre: "S. De Rey, « Excuses wegens onrechtmatige daad: een nieuwe vorm van herstel in natura », note sous Cass. (1re ch.), 26 novembre 2021, C.20.0578.F, TBBR/RGDC 2023, no 9, p. 426-434"
+  url: "https://pure.uva.nl/ws/files/146548904/S._De_Rey_OA_Excuses_wegens_onrechtmatige_daad_noot_Cass._26_november_2021_TBBR_2023_p._426_e.v..pdf"
+  nature: juridique
+  acces: consultee
+  note: "Établit que Mons avait refusé les excuses et que la Cour de cassation a cassé sur ce point."
+
+- key: juristenkrant
+  court: "De Juristenkrant, 2024"
+  titre: "J. De Wit, « Belgische staat moet zich excuseren bij baron de Bonvoisin », De Juristenkrant 2024, no 486, p. 3-4"
+  url: "https://www.jurisquare.be/nl/journal/djk/2024-486/belgische-staat-moet-zich-excuseren-bij-baron-de-bonvoisin/index.html"
+  nature: juridique
+  acces: extrait
+  note: "Notice bibliographique : confirme Mons, 16 juillet 2020, et Liège, 14 novembre 2023."
+
+- key: voorhoof
+  court: "Voorhoof, SLAPP"
+  titre: "D. Voorhoof, contribution sur les procédures-bâillons (slapp.be) et « Rechtbank vrijwaart academische vrijheid », De Juristenkrant 2020, no 417, p. 13"
+  url: "https://www.slapp.be/slappadd/BoekBijdrage_Voorhoof_NOLF.pdf"
+  nature: juridique
+  acces: preparation
+
+- key: crisp1350
+  court: "CRISP, CH 1350"
+  titre: "« L'extrême droite francophone face aux élections », Courrier hebdomadaire du CRISP, no 1350"
+  url: "https://shs.cairn.info/article/CRIS_1350_0001/pdf?lang=fr"
+  nature: academique
+  acces: preparation
+
+- key: crisp1999
+  court: "CRISP, 1999/35"
+  titre: "« Les services de renseignement et de sécurité », Courrier hebdomadaire du CRISP, 1999/35"
+  url: "https://shs.cairn.info/revue-courrier-hebdomadaire-du-crisp-1999-35-page-1"
+  nature: academique
+  acces: preparation
+
+- key: lalibre2024
+  court: "La Libre, 29 mars 2024"
+  titre: "J. Laruelle, « Le baron Benoît de Bonvoisin restaure son honneur après 43 ans de combat », La Libre Belgique, 29 mars 2024"
+  url: "https://www.lalibre.be/belgique/judiciaire/2024/03/29/le-baron-benoit-de-bonvoisin-restaure-son-honneur-apres-43-ans-de-combat-DBRLP4V4JVFMHFUPDSKZVULYEY/"
+  nature: presse
+  acces: consultee
+  note: "Le récit de presse le plus complet du parcours civil."
+
+- key: vrt2024
+  court: "VRT NWS, 29 mars 2024"
+  titre: "« \"Zwarte baron\" eindelijk witgewassen », VRT NWS, 29 mars 2024"
+  url: "https://www.vrt.be/vrtnws/nl/2024/03/29/baron-de-bonvoisin-na-43-jaar-excuses-van-de-belgische-staat/"
+  nature: presse
+  acces: extrait
+  note: "Donne la note de la Sûreté du 5 mai, la note ministérielle du 11 mai et l'arrêt du 14 novembre 2023."
+
+- key: mo2010
+  court: "MO*, 18 févr. 2010"
+  titre: "K. Clerix, « Exclusief: het Comité I-rapport over de zaak-De Bonvoisin », MO*, 18 février 2010"
+  url: "https://www.mo.be/nieuws/exclusief-het-comite-i-rapport-over-de-zaak-de-bonvoisin"
+  nature: presse
+  acces: preparation
+  note: "Première publication d'extraits du rapport de contrôle, alors à l'état de projet."
+
+- key: apache2010
+  court: "Apache / Bende van Nijvel, 30 nov. 2010"
+  titre: "« Hoe de Staatsveiligheid baron de Bonvoisin heeft gepakt », 30 novembre 2010 (source d'origine indiquée : Apache)"
+  url: "https://bendevannijvel.com/2010/11/30/hoe-de-staatsveiligheid-baron-de-bonvoisin-heeft-gepakt/"
+  nature: presse
+  acces: consultee
+  note: "Le résumé le plus détaillé du rapport d'activités 2009. Le ton est favorable au baron, mais l'article rapporte aussi les nuances du Comité."
+
+- key: lesoir2009
+  court: "Le Soir, 12 nov. 2009"
+  titre: "J.-P. Borloo, « Toutes les rumeurs sont basées sur des faux », Le Soir, 12 novembre 2009 (reproduit sur un forum, avec d'autres dépêches de 2007 à 2010)"
+  url: "https://tueriesdubrabant.1fr1.net/t240p25-de-bonvoisin-benoit-baron"
+  nature: presse
+  acces: consultee
+  note: "Lu dans une reproduction de forum, non confrontée à l'édition originale."
+
+- key: lavenir2008
+  court: "L'Avenir, 12 févr. 2008"
+  titre: "« Le baron De Bonvoisin et les faux du KGB », L'Avenir, 12 février 2008"
+  url: "https://www.lavenir.net/actu/belgique/2008/02/12/le-baron-de-bonvoisin-et-les-faux-du-kgb-SQCJ3P3XPJGAXCPAFHIGZETYFQ/"
+  nature: presse
+  acces: preparation
+
+- key: levif2013
+  court: "Le Vif, 21 janv. 2013"
+  titre: "« L'État condamné à verser 100 000 euros au baron de Bonvoisin », Le Vif, 21 janvier 2013"
+  url: "https://www.levif.be/belgique/letat-condamne-a-verser-100-000-euros-au-baron-de-bonvoisin/"
+  nature: presse
+  acces: preparation
+
+- key: rtbf2011
+  court: "RTBF, déc. 2011"
+  titre: "« Le baron de Bonvoisin attaque l'État et réclame plus de 6 millions », RTBF, décembre 2011"
+  url: "https://www.rtbf.be/article/le-baron-de-bonvoisin-attaque-l-etat-et-reclame-plus-de-6-millions-7293123"
+  nature: presse
+  acces: extrait
+
+- key: detijd1996
+  court: "De Tijd, 18 mai 1996"
+  titre: "« De onopgehelderde dossiers van De Bonvoisin », entretien, De (Financieel-Economische) Tijd, 18 mai 1996 (reproduction)"
+  url: "https://bendevannijvel.com/1996/05/18/de-onopgehelderde-dossiers-van-de-bonvoisin/"
+  nature: presse
+  acces: consultee
+
+- key: knack
+  court: "Knack, « De bedkruik »"
+  titre: "« De bedkruik van baron de Bonvoisin », Knack"
+  url: "https://www.knack.be/nieuws/magazine/de-bedkruik-van-baron-de-bonvoisin/article-normal-1079853.html"
+  nature: presse
+  acces: extrait
+
+- key: libe1996
+  court: "Libération, 4 nov. 1996"
+  titre: "« La chute d'un trublion de la politique belge », Libération, 4 novembre 1996"
+  nature: presse
+  acces: preparation
+
+- key: dh2002
+  court: "La DH, 2002"
+  titre: "« Le retour du baron de Bonvoisin » et « Bonvoisin a piégé le parquet », La Dernière Heure, 2002"
+  url: "https://dhnet.be/archive/le-retour-du-baron-de-bonvoisin-51b85be9e4b0de6db9a3d58c"
+  nature: presse
+  acces: extrait
+
+- key: lavenir2023
+  court: "L'Avenir, 20 avr. 2023"
+  titre: "« […] ces autres nobles belges, par ailleurs criminels », L'Avenir et La DH, 20 avril 2023"
+  url: "https://www.lavenir.net/actu/belgique/2023/04/20/la-baronne-myriam-ullens-tuee-par-son-beau-fils-ces-autres-nobles-belges-par-ailleurs-criminels-FEVGSJLOLFA5DF7A4MCIBSFRGY/"
+  nature: presse
+  acces: extrait
+  note: "Mentionne à la fois la condamnation de 1996 pour recel et la relaxe ultérieure en appel."
+
+- key: bouffioux
+  court: "Bouffioux, 1991"
+  titre: "M. Bouffioux, « Les savants mélanges du baron » (février 1991), « Gladio : 445 hommes de l'ombre » (avril 1991), « Public Information Office » (juin 1991), articles republiés sur son blog"
+  url: "https://www.michelbouffioux.be/1991/02/les-savants-melanges-du-baron/"
+  nature: presse
+  acces: extrait
+
+- key: brabant2026
+  court: "Le Quotidien, août 2026"
+  titre: "« Tueurs du Brabant : la piste française tourne court », Le Quotidien (Luxembourg), août 2026, d'après Le Soir"
+  url: "https://www.lequotidien.lu/police-justice/tueurs-du-brabant-la-piste-francaise-tourne-court/1416322"
+  nature: presse
+  acces: preparation
+
+- key: bx1
+  court: "BX1, 2024-2025"
+  titre: "BX1, articles sur la clôture de l'enquête (28 juin 2024) puis sa réouverture sur la piste française"
+  url: "https://bx1.be/categories/news/lenquete-sur-les-tueries-du-brabant-va-etre-rouverte/"
+  nature: presse
+  acces: preparation
+
+- key: dailyscience
+  court: "Daily Science, 2016"
+  titre: "« L'affaire Gladio. Quelle affaire Gladio ? », entretien avec Hervé Hasquin, Daily Science, 13 septembre 2016"
+  url: "https://dailyscience.be/13/09/2016/laffaire-gladio-quelle-affaire-gladio/"
+  nature: presse
+  acces: preparation
+
+- key: eventail
+  court: "L'Éventail, 20 juin 2024"
+  titre: "O. de Trazegnies, « Baron Benoît de Bonvoisin : une affaire Dreyfus en Belgique », L'Éventail, 20 juin 2024"
+  url: "https://www.eventail.be/societe/toutes-categories/baron-benoit-de-bonvoisin-une-affaire-dreyfus-en-belgique"
+  nature: partie
+  acces: consultee
+  note: "Tribune de défense. Utile pour connaître la thèse, à vérifier sur chaque fait."
+
+- key: sitebdb
+  court: "benoitdebonvoisin.com"
+  titre: "Site de défense du baron, « Le complot politico-judiciaire contre Benoît de Bonvoisin », et le document PDF « L'affaire Dreyfus belge »"
+  url: "http://benoitdebonvoisin.com/"
+  nature: partie
+  acces: extrait
+
+- key: spandre
+  court: "Spandre, 2004"
+  titre: "M. Spandre, L'État coupable, Jourdan-Le Clercq, 2004 (version néerlandaise : Schurkenstaat België)"
+  url: "https://bibliotheques.wallonie.be/index.php?lvl=notice_display&id=37164"
+  nature: partie
+  acces: preparation
+  note: "Ouvrage de l'avocat du baron. Non lu : cité pour son existence et sa thèse."
+
+- key: chevalier
+  court: "Chevalier"
+  titre: "R. Chevalier, De weg naar de wanorde (témoignage d'un ancien agent de la Sûreté)"
+  nature: partie
+  acces: preparation
+  note: "Non lu : cité d'après De Tijd (1996)."
+
+- key: debock1981
+  court: "De Bock, 1981"
+  titre: "W. De Bock et al., Extreem-rechts en de Staat, EPO, 1981"
+  nature: partie
+  acces: preparation
+  note: "Ouvrage de l'auteur de la publication du 19 mai 1981. Non lu."
+
+- key: brewaeys
+  court: "Brewaeys et Deliège, 1992"
+  titre: "P. Brewaeys et J.-F. Deliège, De Bonvoisin et Cie. De Liège à Bruxelles, les prédateurs et l'État, EPO, 1992"
+  nature: partie
+  acces: preparation
+  note: "Enquête à charge, antérieure à l'arrêt de Mons. Non lue."
+
+- key: gijsels
+  court: "Gijsels, 1990-1991"
+  titre: "H. Gijsels, De Bende et Co (1990) et Netwerk Gladio (Kritak, 1991)"
+  nature: partie
+  acces: preparation
+  note: "Non lus : cités d'après des sources secondaires."
+
+- key: teacher
+  court: "Teacher, Rogue Agents"
+  titre: "D. Teacher, Rogue Agents. The Cercle and the 6I in the Private Cold War, 1951-1991"
+  url: "https://avalonlibrary.net/ebooks/David%20Teacher%20-%20Rogue%20Agents%20-%20The%20Cercle%20and%20the%206I%20in%20the%20Private%20Cold%20War%201951-1991.pdf"
+  nature: partie
+  acces: preparation
+
+- key: schrijvers
+  court: "Schrijvers"
+  titre: "K. Schrijvers, travaux sur les réseaux d'élites en Belgique, cités sur le forum Bende van Nijvel"
+  url: "https://www.bendevannijvel.com/forum/viewtopic.php?id=537&p=2"
+  nature: academique
+  acces: preparation
+  note: "Citation de seconde main : l'original doit être consulté."
+
+- key: haquin
+  court: "Haquin, 1984"
+  titre: "R. Haquin, Des taupes dans l'extrême droite. La Sûreté de l'État et le WNP, EPO, 1984"
+  nature: presse
+  acces: preparation
+
+- key: wikifr
+  court: "Wikipédia (fr)"
+  titre: "« Benoît de Bonvoisin », Wikipédia en français"
+  url: "https://fr.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin"
+  nature: encyclopedie
+  acces: extrait
+
+- key: wikide
+  court: "Wikipédia (de)"
+  titre: "« Benoît de Bonvoisin », Wikipédia en allemand (et traduction)"
+  url: "https://de.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin"
+  nature: encyclopedie
+  acces: extrait
+
+- key: wikien
+  court: "Wikipédia (en)"
+  titre: "« Benoît de Bonvoisin » et « Westland New Post », Wikipédia en anglais"
+  url: "https://en.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin"
+  nature: encyclopedie
+  acces: extrait
+
+- key: wikinl
+  court: "Wikipédia (nl)"
+  titre: "« Benoît de Bonvoisin », Wikipédia en néerlandais"
+  url: "https://nl.wikipedia.org/wiki/Beno%C3%AEt_de_Bonvoisin"
+  nature: encyclopedie
+  acces: extrait
+
+- key: wikiraes
+  court: "Wikipédia, « Albert Raes »"
+  titre: "« Albert Raes », Wikipédia (anglais et français)"
+  url: "https://en.wikipedia.org/wiki/Albert_Raes"
+  nature: encyclopedie
+  acces: extrait
+
+- key: forumbvn
+  court: "Forum Bende van Nijvel"
+  titre: "Forum bendevannijvel.com, fils « Benoît de Bonvoisin » et « Westland New Post »"
+  url: "https://www.bendevannijvel.com/forum/viewtopic.php?id=537"
+  nature: forum
+  acces: preparation
